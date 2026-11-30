@@ -202,6 +202,36 @@ export function SelectContentFixture() {
   );
 }
 
+const updateChannels = [
+  { value: 'stable', label: 'Stable', description: 'Tested releases' },
+  { value: 'nightly', label: 'Nightly', description: 'The newest changes, every six hours' },
+];
+
+export function SelectValueDescriptionFixture() {
+  return (
+    <Select
+      label="Update channel"
+      visibleLabel={false}
+      defaultValue="stable"
+      valueDescription
+      items={updateChannels}
+    />
+  );
+}
+
+export function SelectValueDescriptionNarrowFixture() {
+  return (
+    <div style={{ inlineSize: '10rem' }}>
+      <Select
+        label="Update channel"
+        defaultValue="nightly"
+        valueDescription
+        items={updateChannels}
+      />
+    </div>
+  );
+}
+
 export function LabelFirstFixture() {
   return (
     <>

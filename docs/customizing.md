@@ -381,7 +381,7 @@ envUI's styles sit in the `env` cascade layer, so the application's CSS outside 
 
 ### Select
 
-- Parts: `env-select`, `env-select-control`, `env-select-end`, `env-select-group`, `env-select-group-label`, `env-select-icon`, `env-select-item`, `env-select-item-indicator`, `env-select-label`, `env-select-list`, `env-select-placeholder`, `env-select-popup`, `env-select-sizer`, `env-select-trigger`, `env-select-value`, `env-select-value-start` (slot)
+- Parts: `env-select`, `env-select-control`, `env-select-end`, `env-select-group`, `env-select-group-label`, `env-select-icon`, `env-select-item`, `env-select-item-indicator`, `env-select-label`, `env-select-list`, `env-select-placeholder`, `env-select-popup`, `env-select-sizer`, `env-select-trigger`, `env-select-value`, `env-select-value-description`, `env-select-value-line`, `env-select-value-start` (slot)
 - States: `data-disabled` on `env-select-item`; `data-highlighted` on `env-select-item`; `data-label-hidden`; `data-selected` on `env-select-item`
 - Color properties: `--env-select-container`, `--env-select-content`, `--env-select-outline`
 
