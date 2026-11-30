@@ -7003,6 +7003,13 @@
           "description": "A hint for the browser's autofill, such as country, set on the hidden input."
         },
         {
+          "name": "valueDescription",
+          "type": "boolean",
+          "required": false,
+          "default": "false",
+          "description": "Show the chosen option's description on the trigger too, muted after its label, such as Stable, then Tested releases, for options whose meaning is in their description. The trigger keeps the width of its longest option and description, and cuts the description short where it doesn't fit."
+        },
+        {
           "name": "label",
           "type": "ReactNode",
           "required": false,

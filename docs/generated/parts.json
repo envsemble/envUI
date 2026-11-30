@@ -4681,6 +4681,14 @@
           "description": "The chosen option's label."
         },
         {
+          "class": "env-select-value-description",
+          "description": "The chosen option's description after its label, with valueDescription."
+        },
+        {
+          "class": "env-select-value-line",
+          "description": "The chosen option's label and description on one line, with valueDescription."
+        },
+        {
           "class": "env-select-value-start",
           "description": "The slot of the chosen option's start content on the trigger.",
           "slot": true

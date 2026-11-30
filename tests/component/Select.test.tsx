@@ -356,3 +356,32 @@ test('options take start and end content and groups, and the trigger shows the c
     .poll(() => trigger.element().querySelector('[data-testid="dot-orange"]'))
     .not.toBeNull();
 });
+
+test('with valueDescription, the trigger shows the chosen option’s description after its label, sized for the longest', async () => {
+  mount({ default: fixture.SelectValueDescriptionFixture });
+  const trigger = select('Update channel');
+  await expect.poll(text(trigger)).toBe('StableTested releases');
+  const value = trigger.element().querySelector('.env-select-value')!;
+  const description = trigger.element().querySelector('.env-select-value-description')!;
+  expect(box(description).x).toBeGreaterThan(box(value).x + box(value).width);
+  expect(css(description, 'color')).not.toBe(css(value, 'color'));
+  const width = box(trigger.element()).width;
+  await trigger.click();
+  await isOpen();
+  await option('Nightly').click();
+  await isClosed();
+  await expect.poll(text(trigger)).toBe('NightlyThe newest changes, every six hours');
+  expect(box(trigger.element()).width).toBeCloseTo(width, 0);
+  const longest = trigger.element().querySelector('.env-select-value-description')!;
+  expect(longest.scrollWidth).toBeLessThanOrEqual(longest.clientWidth);
+});
+
+test('with valueDescription on a narrow trigger, the description is cut short and the label is not', async () => {
+  mount({ default: fixture.SelectValueDescriptionNarrowFixture });
+  const trigger = select('Update channel');
+  await expect.poll(text(trigger)).toBe('NightlyThe newest changes, every six hours');
+  const value = trigger.element().querySelector('.env-select-value')!;
+  const description = trigger.element().querySelector('.env-select-value-description')!;
+  expect(value.scrollWidth).toBeLessThanOrEqual(value.clientWidth);
+  expect(description.scrollWidth).toBeGreaterThan(description.clientWidth);
+});

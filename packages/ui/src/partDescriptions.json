@@ -666,6 +666,8 @@
       "env-select-sizer": "The labels of every option, hidden, which give the field its width without a visible label.",
       "env-select-trigger": "The button that shows the value and opens the list.",
       "env-select-value": "The chosen option's label.",
+      "env-select-value-description": "The chosen option's description after its label, with valueDescription.",
+      "env-select-value-line": "The chosen option's label and description on one line, with valueDescription.",
       "env-select-value-start": "The slot of the chosen option's start content on the trigger."
     },
     "Sheet": {
