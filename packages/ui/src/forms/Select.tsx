@@ -326,6 +326,12 @@ export function Select({
     },
     form,
   );
+  const chosen = (
+    <BaseSelect.Value
+      className="env-select-value"
+      placeholder={<span className="env-select-placeholder">{placeholder ?? ' '}</span>}
+    />
+  );
   return (
     <BaseSelect.Root<string>
       items={options}
@@ -384,17 +390,11 @@ export function Select({
           <ChosenStart options={options} value={selectedValue} />
           {valueDescription ? (
             <span className="env-select-value-line">
-              <BaseSelect.Value
-                className="env-select-value"
-                placeholder={<span className="env-select-placeholder">{placeholder ?? ' '}</span>}
-              />
+              {chosen}
               <ChosenDescription options={options} value={selectedValue} />
             </span>
           ) : (
-            <BaseSelect.Value
-              className="env-select-value"
-              placeholder={<span className="env-select-placeholder">{placeholder ?? ' '}</span>}
-            />
+            chosen
           )}
           <WidthOfLongestOption items={options} withDescriptions={valueDescription} />
         </BaseSelect.Trigger>

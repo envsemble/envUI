@@ -77,7 +77,6 @@
     display: flex;
     align-items: baseline;
     gap: var(--env-space-2);
-    min-inline-size: 0;
   }
   .env-select-value-line > .env-select-value {
     flex: 0 0 auto;
