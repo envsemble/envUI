@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.1.0 — 2026-11-30
+
+A minor release: Select can show the chosen option's description on its trigger.
+
+### Minor Changes
+
+- Select takes `valueDescription`: the trigger shows the chosen option's `description` too, muted after its label, such as Stable, then Tested releases, and keeps the width of its longest option and description. Off by default. See [Select](https://github.com/envsemble/envUI/blob/main/docs/components/select.md).
+
 ## 3.0.1 — 2026-11-21
 
 A patch release with one fix, to CodeBlock.

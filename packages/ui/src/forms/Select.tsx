@@ -43,7 +43,10 @@ export interface SelectItem {
   value: string;
   /** The option's name in the list and, once chosen, on the trigger; typing it jumps to the option. */
   label: string;
-  /** A muted second line under the label in the list, such as why the option is unavailable. */
+  /**
+   * A muted second line under the label in the list, such as why the option is unavailable; with
+   * the select's valueDescription, also after the label on the trigger once chosen.
+   */
   description?: string;
   /**
    * Content before the label, in the list and, once chosen, on the trigger, such as a status dot,
@@ -148,6 +151,14 @@ export interface SelectProps
   placeholder?: string;
   /** A hint for the browser's autofill, such as country, set on the hidden input. */
   autoComplete?: string;
+  /**
+   * Show the chosen option's description on the trigger too, muted after its label, such as
+   * Stable, then Tested releases, for options whose meaning is in their description. The trigger keeps
+   * the width of its longest option and description, and cuts the description short where it
+   * doesn't fit.
+   * @default false
+   */
+  valueDescription?: boolean;
 }
 
 function PositionerBelowTrigger(props: ComponentProps<typeof BaseSelect.Positioner>) {
@@ -203,11 +214,21 @@ function restoreOptionFocusBaseUiLostOnBusyPage(
   option?.focus({ preventScroll: true });
 }
 
-function WidthOfLongestOption({ items }: { items: readonly SelectItem[] }) {
+function WidthOfLongestOption({
+  items,
+  withDescriptions,
+}: {
+  items: readonly SelectItem[];
+  withDescriptions: boolean;
+}) {
   return (
     <span className="env-select-sizer" aria-hidden="true">
       {items.map((item) => (
-        <span key={item.value} data-label={item.label} />
+        <span
+          key={item.value}
+          data-label={item.label}
+          data-description={(withDescriptions && item.description) || undefined}
+        />
       ))}
     </span>
   );
@@ -221,6 +242,18 @@ function ChosenStart({ options, value }: { options: readonly SelectItem[]; value
       {start}
     </Slot>
   );
+}
+
+function ChosenDescription({
+  options,
+  value,
+}: {
+  options: readonly SelectItem[];
+  value: string | null;
+}) {
+  const description = options.find((option) => option.value === value)?.description;
+  if (!description) return null;
+  return <span className="env-select-value-description">{description}</span>;
 }
 
 /**
@@ -248,6 +281,7 @@ export function Select({
   'aria-invalid': invalid,
   placeholder,
   autoComplete,
+  valueDescription = false,
   size,
   visibleLabel,
   form,
@@ -291,6 +325,12 @@ export function Select({
       if (input) input.value = resetValue ?? '';
     },
     form,
+  );
+  const chosen = (
+    <BaseSelect.Value
+      className="env-select-value"
+      placeholder={<span className="env-select-placeholder">{placeholder ?? ' '}</span>}
+    />
   );
   return (
     <BaseSelect.Root<string>
@@ -348,11 +388,15 @@ export function Select({
           className="env-text-field-input env-select-trigger"
         >
           <ChosenStart options={options} value={selectedValue} />
-          <BaseSelect.Value
-            className="env-select-value"
-            placeholder={<span className="env-select-placeholder">{placeholder ?? ' '}</span>}
-          />
-          <WidthOfLongestOption items={options} />
+          {valueDescription ? (
+            <span className="env-select-value-line">
+              {chosen}
+              <ChosenDescription options={options} value={selectedValue} />
+            </span>
+          ) : (
+            chosen
+          )}
+          <WidthOfLongestOption items={options} withDescriptions={valueDescription} />
         </BaseSelect.Trigger>
         <span className="env-text-field-end env-select-end" aria-hidden="true">
           <span className="env-icon env-select-icon">

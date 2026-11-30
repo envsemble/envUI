@@ -37,6 +37,7 @@ examples:
   SelectAnatomy: anatomy
   SelectListAnatomy: anatomy
   SettingsForm: example
+  UpdateChannel: example
 ---
 
 # Select
@@ -52,6 +53,12 @@ examples:
 ### Pictures and groups
 
 ```tsx figure=Assignee
+
+```
+
+### The description on the trigger
+
+```tsx figure=UpdateChannel
 
 ```
 
