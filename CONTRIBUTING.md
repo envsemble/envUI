@@ -53,3 +53,5 @@ The link brings envUI's own React; run the application's type checks and tests a
 1. Branch from `dev`, and keep the change to one purpose.
 2. Add a changeset where people using envUI notice the change, as [AGENTS.md](AGENTS.md#record-the-change) says.
 3. Run `npm run check:affected`, then open a pull request into `dev`. CI runs once it is ready for review.
+
+CI scans the commit's history for credentials with Betterleaks. When it reports something that is not a real credential, use a made-up value in a test or example, where [`.betterleaks.toml`](.betterleaks.toml) quiets the generic rules, or end any other line with a `betterleaks:allow` comment and say in the pull request why it is safe. Never accept a finding by its commit's fingerprint in a `.betterleaksignore`: a squash or rebase merge gives the line a new commit and the finding comes back.
