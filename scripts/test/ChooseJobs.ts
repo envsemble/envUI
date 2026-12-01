@@ -70,7 +70,7 @@ export const jobRules: { paths: string[]; jobs: Job[] | 'all' }[] = [
       '.prettierignore',
       '.gitattributes',
       '.gitignore',
-      '.betterleaksignore',
+      '.betterleaks.toml',
     ],
     jobs: [],
   },
