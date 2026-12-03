@@ -36,7 +36,6 @@ const alwaysSquare = new Set([
   'packages/ui/src/styles/Checkbox.css .env-checkbox-box::before',
   'packages/ui/src/styles/ColorPicker.css .env-color-picker-thumb',
   'packages/ui/src/styles/DropZone.css .env-drop-zone-icon',
-  'packages/ui/src/styles/Switch.css .env-switch-input::before',
 ]);
 
 test('round corners are capped, except on parts that are always square, each still listed for a round corner', () => {

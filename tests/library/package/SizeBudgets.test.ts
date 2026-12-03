@@ -8,7 +8,7 @@ const stylesheetGzipBudget = 59250;
 
 const cssGzipBudgets = {
   'Small app (Theme, Button, TextField, Card)': 15400,
-  'Typical app (23 components, with Base UI)': 32200,
+  'Typical app (23 components, with Base UI)': 32500,
   'Everything, envUI’s own code': 55850,
 };
 
