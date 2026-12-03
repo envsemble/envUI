@@ -1,5 +1,9 @@
 # @envsemble/stylelint-config-envui
 
+## 3.2.0 — 2026-12-03
+
+No changes in this release.
+
 ## 3.1.0 — 2026-11-30
 
 No changes in this release.
