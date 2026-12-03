@@ -676,6 +676,13 @@
         "high": 4.5
       }
     },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-list-item": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-muted": {
       "kind": "non-text",
       "minimum": {
@@ -704,7 +711,56 @@
         "high": 4.5
       }
     },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected-accent": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected-accent-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected-accent-pressed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-selected-pressed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-list-item": {
       "kind": "non-text",
       "minimum": {
         "standard": 3,
@@ -739,7 +795,56 @@
         "high": 4.5
       }
     },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected-accent": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected-accent-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected-accent-pressed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-selected-pressed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-list-item": {
       "kind": "non-text",
       "minimum": {
         "standard": 3,
@@ -768,6 +873,48 @@
       }
     },
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected-accent": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected-accent-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected-accent-pressed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected-hover": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-selected-pressed": {
       "kind": "non-text",
       "minimum": {
         "standard": 3,
@@ -7924,8 +8071,11 @@
     "--env-color-bg-switch-on on catalogue-canvas",
     "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over catalogue-canvas",
     "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-list-item-bg",
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-list-item-bg",
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-list-item-bg",
     "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over catalogue-canvas",
     "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over catalogue-canvas",
     "--env-color-border-accent on --env-color-list-item-bg",

@@ -540,10 +540,22 @@
             "$value": "{color.bg.neutral.muted}"
           },
           "hover": {
-            "$value": "{color.bg.neutral.muted.hover}"
+            "$value": {
+              "colorSpace": "oklch",
+              "components": {
+                "$ref": "#/palette/neutral/6/$value/components"
+              },
+              "alpha": 0.145
+            }
           },
           "pressed": {
-            "$value": "{color.bg.neutral.muted.pressed}"
+            "$value": {
+              "colorSpace": "oklch",
+              "components": {
+                "$ref": "#/palette/neutral/6/$value/components"
+              },
+              "alpha": 0.165
+            }
           }
         },
         "thumb": {

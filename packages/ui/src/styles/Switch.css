@@ -22,8 +22,16 @@
 
   .env-switch {
     --_switch-own-handle: var(--env-switch-content);
-    --_switch-handle: var(--env-switch-content, var(--env-color-bg-switch-thumb));
-    --_switch-on-handle: var(--env-switch-selected-content, var(--env-color-bg-switch-thumb-on));
+    --_switch-handle: var(--env-switch-content, var(--env-color-fg-control));
+    --_switch-own-on-handle: color-mix(
+      in srgb,
+      var(--env-switch-selected) 0%,
+      var(--env-color-fg-on-emphasis)
+    );
+    --_switch-on-handle: var(
+      --env-switch-selected-content,
+      var(--_switch-own-on-handle, var(--env-color-bg-switch-thumb-on))
+    );
     --_switch-ring: var(--env-switch-outline, var(--env-color-border-switch));
     --_switch-off-gate: color-mix(
       in srgb,

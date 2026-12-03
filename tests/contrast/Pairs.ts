@@ -179,7 +179,7 @@ const switchGrounds = [page, surface, muted, raised] as const;
 const switchOffQuiet = {
   minimum: { standard: 1.1 },
   rationale:
-    'A switch that is off is quiet at standard contrast by choice: a faint track with no ring and a thumb close to it, below the 3:1 that WCAG 1.4.11 asks of a control’s boundary. Its label names it and the thumb’s side says its state; the thumb is held to 1.1:1 on the track so that it never disappears. High contrast gives it the control boundary as a ring and a thumb of 4.5:1.',
+    'A switch that is off is quiet at standard contrast by choice: a faint track with no ring and a thumb close to it, below the 3:1 that WCAG 1.4.11 asks of a control’s boundary. Its label names it and the thumb’s side says its state; the thumb is held to 1.1:1 on the track so that it never disappears. High contrast gives it the control boundary as a ring and a thumb in the control color, 4.5:1 or more on the track.',
 } as const;
 
 const popupEdge = {
@@ -348,8 +348,11 @@ const registry: readonly ContrastPair[] = merged([
   ...['', '-hover', '-pressed'].flatMap((state) => [
     ...nonText(
       '--env-color-bg-switch-thumb-on',
-      switchGrounds.map((ground) => [`--env-color-bg-switch-on${state}`, ground]),
-      'The thumb of a switch that is on, on its track: the mark that says it is on. In dark the track is translucent, so it is measured on each surface it sits on',
+      [...switchGrounds, row, ...selections].map((ground) => [
+        `--env-color-bg-switch-on${state}`,
+        ground,
+      ]),
+      'The thumb of a switch that is on, on its track: the mark that says it is on. In dark the track is translucent, so it is measured on each surface it sits on, a list item and a selected table row too',
     ),
     ...nonText(
       `--env-color-bg-switch-thumb${state}`,

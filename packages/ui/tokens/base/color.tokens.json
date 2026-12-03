@@ -701,7 +701,7 @@
         },
         "thumb": {
           "$root": {
-            "$description": "The thumb of a switch that is off: white in light, and in dark a faint layer of the text color over the track. Quiet at standard contrast, where the thumb’s side and the track’s fill say the state; a mark of at least 3:1 on the track at high contrast.",
+            "$description": "The thumb of a switch that is off: white in light, and in dark a faint layer of the text color over the track. Quiet at standard contrast, where the thumb’s side and the track’s fill say the state; the control color, color.fg.control, at high contrast.",
             "$value": "{palette.neutral.0}",
             "$extensions": {
               "com.envsemble.envui": {

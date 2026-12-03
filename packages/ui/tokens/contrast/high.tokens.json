@@ -341,13 +341,13 @@
         },
         "thumb": {
           "$root": {
-            "$value": "{color.border.default.pressed}"
+            "$value": "{color.fg.control}"
           },
           "hover": {
-            "$value": "{color.fg.muted}"
+            "$value": "{color.fg.control}"
           },
           "pressed": {
-            "$value": "{color.fg.muted}"
+            "$value": "{color.fg.control}"
           },
           "on": {
             "$value": "{color.fg.on-emphasis}"

@@ -140,7 +140,7 @@ export const dropped: readonly { pair: string; rationale: string }[] = [
     ].map((ground) => ({
       pair: `${thumb} on --env-color-bg-neutral-muted${state} over ${ground}`,
       rationale:
-        'The thumb of a switch that is off takes its own tokens, --env-color-bg-switch-thumb and its hover and pressed grades, measured on the track under those names: quiet at standard contrast by choice, held to 1.1:1, and this same mark at high contrast, at 4.5:1.',
+        'The thumb of a switch that is off takes its own tokens, --env-color-bg-switch-thumb and its hover and pressed grades, measured on the track under those names: quiet at standard contrast by choice, held to 1.1:1, and the control color at high contrast, 4.5:1 or more.',
     })),
   ),
   ...(['accent', 'success', 'warning', 'danger'] as const).flatMap((tone) =>

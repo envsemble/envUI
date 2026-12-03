@@ -415,8 +415,8 @@
   --env-color-bg-success-subtle-hover: rgb(60 144 86 / 0.22);
   --env-color-bg-success-subtle-pressed: rgb(60 144 86 / 0.3);
   --env-color-bg-switch-on: var(--env-color-bg-neutral-muted);
-  --env-color-bg-switch-on-hover: var(--env-color-bg-neutral-muted-hover);
-  --env-color-bg-switch-on-pressed: var(--env-color-bg-neutral-muted-pressed);
+  --env-color-bg-switch-on-hover: rgb(232 234 238 / 0.145);
+  --env-color-bg-switch-on-pressed: rgb(232 234 238 / 0.165);
   --env-color-bg-switch-thumb: rgb(232 234 238 / 0.08);
   --env-color-bg-switch-thumb-hover: rgb(232 234 238 / 0.12);
   --env-color-bg-switch-thumb-on: var(--env-color-bg-neutral-emphasis);
@@ -572,10 +572,10 @@
   --env-color-bg-switch-on: var(--env-color-bg-primary-emphasis);
   --env-color-bg-switch-on-hover: var(--env-color-bg-primary-emphasis-hover);
   --env-color-bg-switch-on-pressed: var(--env-color-bg-primary-emphasis-pressed);
-  --env-color-bg-switch-thumb: var(--env-color-border-default-pressed);
-  --env-color-bg-switch-thumb-hover: var(--env-color-fg-muted);
+  --env-color-bg-switch-thumb: var(--env-color-fg-control);
+  --env-color-bg-switch-thumb-hover: var(--env-color-fg-control);
   --env-color-bg-switch-thumb-on: var(--env-color-fg-on-emphasis);
-  --env-color-bg-switch-thumb-pressed: var(--env-color-fg-muted);
+  --env-color-bg-switch-thumb-pressed: var(--env-color-fg-control);
   --env-color-bg-warning-emphasis: #553200;
   --env-color-border-accent: rgb(99 4 125 / 0.55);
   --env-color-border-danger: rgb(122 2 0 / 0.55);
@@ -728,10 +728,10 @@
     --env-color-bg-switch-on: var(--env-color-bg-primary-emphasis);
     --env-color-bg-switch-on-hover: var(--env-color-bg-primary-emphasis-hover);
     --env-color-bg-switch-on-pressed: var(--env-color-bg-primary-emphasis-pressed);
-    --env-color-bg-switch-thumb: var(--env-color-border-default-pressed);
-    --env-color-bg-switch-thumb-hover: var(--env-color-fg-muted);
+    --env-color-bg-switch-thumb: var(--env-color-fg-control);
+    --env-color-bg-switch-thumb-hover: var(--env-color-fg-control);
     --env-color-bg-switch-thumb-on: var(--env-color-fg-on-emphasis);
-    --env-color-bg-switch-thumb-pressed: var(--env-color-fg-muted);
+    --env-color-bg-switch-thumb-pressed: var(--env-color-fg-control);
     --env-color-bg-warning-emphasis: #553200;
     --env-color-border-accent: rgb(99 4 125 / 0.55);
     --env-color-border-danger: rgb(122 2 0 / 0.55);

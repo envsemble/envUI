@@ -155,6 +155,14 @@ function ColorOverrides() {
         <Button data-testid="override-inside">Inside the area</Button>
         <Switch label="Inside the area" defaultChecked data-testid="override-switch" />
       </Theme>
+      <Theme theme="dark">
+        <Switch
+          label="Own track"
+          defaultChecked
+          data-testid="own-track-switch"
+          style={{ '--env-switch-selected': '#176f35' }}
+        />
+      </Theme>
       <div data-testid="custom-button-wrapper">
         <Button data-testid="custom-button-primary">Custom primary</Button>
         <Button variant="secondary" data-testid="custom-button-secondary">
