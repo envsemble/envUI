@@ -53,11 +53,11 @@ test('boxes and tracks follow the scale, on targets of 24 px, or the touch heigh
       const alerts = page.getByRole('switch', { name: 'Alerts', exact: true }).element();
       const track = box(alerts);
       expect([track.width, track.height].map(Math.round), label).toEqual(
-        scale === 'comfortable' ? [40, 24] : [36, 22],
+        scale === 'comfortable' ? [40, 22] : [36, 20],
       );
       await expect
         .poll(() => css(alerts, 'width', '::before'), { message: label })
-        .toBe(scale === 'comfortable' ? '16px' : '14px');
+        .toBe(scale === 'comfortable' ? '18px' : '16px');
       expect(box(rootOf(alerts)).height, label).toBeGreaterThanOrEqual(target);
 
       const select = page.getByRole('checkbox', { name: 'Select row', exact: true });

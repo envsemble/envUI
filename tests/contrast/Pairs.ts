@@ -175,6 +175,13 @@ const different = (fill: string, backgrounds: readonly Background[], note?: stri
 const distinct = (fill: string, backgrounds: readonly Background[], note?: string) =>
   on('distinct', fill, backgrounds, note);
 
+const switchGrounds = [page, surface, muted, raised] as const;
+const switchOffQuiet = {
+  minimum: { standard: 1.1 },
+  rationale:
+    'A switch that is off is quiet at standard contrast by choice: a faint track with no ring and a thumb close to it, below the 3:1 that WCAG 1.4.11 asks of a control’s boundary. Its label names it and the thumb’s side says its state; the thumb is held to 1.1:1 on the track so that it never disappears. High contrast gives it the control boundary as a ring and a thumb of 4.5:1.',
+} as const;
+
 const popupEdge = {
   minimum: { standard: 1.6 },
   rationale:
@@ -336,32 +343,26 @@ const registry: readonly ContrastPair[] = merged([
       '--env-color-bg-primary-emphasis-hover',
       '--env-color-bg-primary-emphasis-pressed',
     ],
-    'The chosen calendar day and time, the check of a checked checkbox and the thumb of a switch that is on',
+    'The chosen calendar day and time, the check of a checked checkbox, and at high contrast the thumb of a switch that is on',
   ),
-  ...nonText(
-    '--env-color-border-default-pressed',
-    [
-      [fill, page],
-      [fill, surface],
-      [fill, muted],
-      [fill, raised],
-    ],
-    'The thumb of a switch that is off on its track at rest: the fill is translucent, so it is measured on each surface it sits on',
-  ),
-  ...nonText(
-    '--env-color-fg-muted',
-    [
-      ['--env-color-bg-neutral-muted-hover', page],
-      ['--env-color-bg-neutral-muted-pressed', page],
-      ['--env-color-bg-neutral-muted-hover', surface],
-      ['--env-color-bg-neutral-muted-pressed', surface],
-      ['--env-color-bg-neutral-muted-hover', muted],
-      ['--env-color-bg-neutral-muted-pressed', muted],
-      ['--env-color-bg-neutral-muted-hover', raised],
-      ['--env-color-bg-neutral-muted-pressed', raised],
-    ],
-    'The thumb of a switch that is off on its track under the pointer and pressed',
-  ),
+  ...['', '-hover', '-pressed'].flatMap((state) => [
+    ...nonText(
+      '--env-color-bg-switch-thumb-on',
+      switchGrounds.map((ground) => [`--env-color-bg-switch-on${state}`, ground]),
+      'The thumb of a switch that is on, on its track: the mark that says it is on. In dark the track is translucent, so it is measured on each surface it sits on',
+    ),
+    ...nonText(
+      `--env-color-bg-switch-thumb${state}`,
+      switchGrounds.map((ground) => [`${fill}${state}`, ground]),
+      'The thumb of a switch that is off, on its track',
+      switchOffQuiet,
+    ),
+  ]),
+  ...nonText('--env-color-bg-switch-on', switchGrounds, 'The track of a switch that is on', {
+    contrast: 'high',
+    rationale:
+      'At standard contrast the thumb says a switch is on, measured on its track at 3:1: in dark the track keeps the fill of a switch that is off. High contrast fills the track, measured there.',
+  }),
   ...text(
     '--env-color-fg-muted',
     [page, surface, muted, raised].map((ground) => [fill, ground]),
@@ -573,7 +574,7 @@ const registry: readonly ContrastPair[] = merged([
   ...nonText(
     '--env-color-border-default',
     [field, page, surface, muted, raised, popup],
-    'The only boundary of outlined fields, the composer, outlined buttons, Select triggers and the track of a switch that is off; DropZone takes it too',
+    'The only boundary of outlined fields, the composer, outlined buttons and Select triggers, and at high contrast the ring of a switch that is off; DropZone takes it too',
   ),
   ...nonText(
     'composer-hover-edge',
@@ -732,7 +733,7 @@ const registry: readonly ContrastPair[] = merged([
   ...nonText(
     '--env-color-bg-primary-emphasis',
     [page, surface, muted, popup, popupHover, ...selections, raised, row],
-    'A chosen radio; a checked checkbox and the track of a switch that is on, also in a list item and a selected table row; check marks in menus and options, also on a selected option under the pointer; the chosen calendar day',
+    'A chosen radio; a checked checkbox, and at high contrast the track of a switch that is on, also in a list item and a selected table row; check marks in menus and options, also on a selected option under the pointer; the chosen calendar day',
   ),
 
   ...text(

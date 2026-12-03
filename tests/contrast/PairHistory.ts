@@ -124,6 +124,25 @@ export const dropped: readonly { pair: string; rationale: string }[] = [
         'The thumb of a switch that is off is muted, so it no longer outweighs a switch that is on: --env-color-border-default-pressed at rest and --env-color-fg-muted under the pointer and pressed, each measured on the track at 3:1 as the control’s boundary.',
     })),
   ),
+  ...(
+    [
+      ['--env-color-border-default-pressed', ''],
+      ['--env-color-fg-muted', '-hover'],
+      ['--env-color-fg-muted', '-pressed'],
+    ] as const
+  ).flatMap(([thumb, state]) =>
+    [
+      '--env-color-bg-default',
+      '--env-color-bg-muted',
+      '--env-color-bg-page',
+      '--env-color-bg-raised',
+      '--env-color-bg-recessed',
+    ].map((ground) => ({
+      pair: `${thumb} on --env-color-bg-neutral-muted${state} over ${ground}`,
+      rationale:
+        'The thumb of a switch that is off takes its own tokens, --env-color-bg-switch-thumb and its hover and pressed grades, measured on the track under those names: quiet at standard contrast by choice, held to 1.1:1, and this same mark at high contrast, at 4.5:1.',
+    })),
+  ),
   ...(['accent', 'success', 'warning', 'danger'] as const).flatMap((tone) =>
     ['--env-color-bg-page', '--env-color-bg-default', '--env-color-bg-recessed'].map((ground) => ({
       pair: `--env-color-border-${tone}-muted on ${ground}`,
@@ -1804,6 +1823,18 @@ export const renamed: readonly { from: string; to: string; rationale: string }[]
     to: `--env-color-fg-control on --env-color-bg-neutral-muted${state} over --env-color-bg-recessed`,
     rationale:
       'The catalogue’s canvas, a formula in its style sheet, is the recessed surface, --env-color-bg-recessed: the same shade deeper than the page, a token of the themes.',
+  })),
+  ...(
+    [
+      ['--env-color-border-default-pressed', ''],
+      ['--env-color-fg-muted', '-hover'],
+      ['--env-color-fg-muted', '-pressed'],
+    ] as const
+  ).map(([thumb, state]) => ({
+    from: `${thumb} on --env-color-bg-neutral-muted${state} over catalogue-canvas`,
+    to: `${thumb} on --env-color-bg-neutral-muted${state} over --env-color-bg-recessed`,
+    rationale:
+      'The catalogue’s canvas, a formula in its style sheet, is the recessed surface, --env-color-bg-recessed; the switch thumb this measured took its own tokens, so the recessed pair is dropped too.',
   })),
   ...(['accent', 'success', 'warning', 'danger'] as const).map((tone) => ({
     from: `--env-color-border-${tone}-muted on catalogue-canvas`,

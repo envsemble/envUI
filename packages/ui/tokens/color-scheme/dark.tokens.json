@@ -534,6 +534,51 @@
           "$value": "{color.bg.muted.pressed}"
         }
       },
+      "switch": {
+        "on": {
+          "$root": {
+            "$value": "{color.bg.neutral.muted}"
+          },
+          "hover": {
+            "$value": "{color.bg.neutral.muted.hover}"
+          },
+          "pressed": {
+            "$value": "{color.bg.neutral.muted.pressed}"
+          }
+        },
+        "thumb": {
+          "$root": {
+            "$value": {
+              "colorSpace": "oklch",
+              "components": {
+                "$ref": "#/palette/neutral/6/$value/components"
+              },
+              "alpha": 0.08
+            }
+          },
+          "hover": {
+            "$value": {
+              "colorSpace": "oklch",
+              "components": {
+                "$ref": "#/palette/neutral/6/$value/components"
+              },
+              "alpha": 0.12
+            }
+          },
+          "pressed": {
+            "$value": {
+              "colorSpace": "oklch",
+              "components": {
+                "$ref": "#/palette/neutral/6/$value/components"
+              },
+              "alpha": 0.16
+            }
+          },
+          "on": {
+            "$value": "{color.bg.neutral.emphasis}"
+          }
+        }
+      },
       "row": {
         "hover": {
           "$value": {
@@ -736,6 +781,13 @@
       }
     },
     "border": {
+      "switch": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0, 0, 0],
+          "alpha": 0
+        }
+      },
       "default": {
         "$root": {
           "$value": "{palette.neutral.40}"

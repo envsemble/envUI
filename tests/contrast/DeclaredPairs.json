@@ -569,6 +569,246 @@
         "high": 0.04
       }
     },
+    "--env-color-bg-switch-on on --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-on on --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-on on --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-on on --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-on on --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 3,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over --env-color-bg-default": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over --env-color-bg-muted": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over --env-color-bg-page": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over --env-color-bg-raised": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over --env-color-bg-recessed": {
+      "kind": "non-text",
+      "minimum": {
+        "standard": 1.1,
+        "high": 4.5
+      }
+    },
     "--env-color-border-accent on --env-color-bg-default": {
       "kind": "non-text",
       "minimum": {
@@ -913,41 +1153,6 @@
       }
     },
     "--env-color-border-default on --env-color-bg-recessed": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-default": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-muted": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-page": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-raised": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-recessed": {
       "kind": "non-text",
       "minimum": {
         "standard": 3,
@@ -4689,76 +4894,6 @@
         "high": 7
       }
     },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-default": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-muted": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-page": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-raised": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-recessed": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-default": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-muted": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-page": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-raised": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
-    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-recessed": {
-      "kind": "non-text",
-      "minimum": {
-        "standard": 3,
-        "high": 4.5
-      }
-    },
     "--env-color-fg-muted on --env-color-bg-neutral-subtle-hover over --env-color-bg-default": {
       "kind": "text",
       "minimum": {
@@ -7220,6 +7355,11 @@
     "--env-color-border-danger-muted on --env-color-bg-default",
     "--env-color-border-danger-muted on --env-color-bg-page",
     "--env-color-border-danger-muted on --env-color-bg-recessed",
+    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-default",
+    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-muted",
+    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-page",
+    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-raised",
+    "--env-color-border-default-pressed on --env-color-bg-neutral-muted over --env-color-bg-recessed",
     "--env-color-border-primary-emphasis on --env-color-bg-field",
     "--env-color-border-success-muted on --env-color-bg-default",
     "--env-color-border-success-muted on --env-color-bg-page",
@@ -7254,6 +7394,16 @@
     "--env-color-fg-default on catalogue-band",
     "--env-color-fg-link on catalogue-band",
     "--env-color-fg-muted on --env-color-bg-muted-hover",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-default",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-muted",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-page",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-raised",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-hover over --env-color-bg-recessed",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-default",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-muted",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-page",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-raised",
+    "--env-color-fg-muted on --env-color-bg-neutral-muted-pressed over --env-color-bg-recessed",
     "--env-color-fg-muted on --env-color-bg-neutral-subtle-hover over --env-color-bg-neutral-muted over --env-color-bg-page",
     "--env-color-fg-muted on --env-color-bg-neutral-subtle-hover over --env-color-bg-neutral-muted over --env-color-bg-recessed",
     "--env-color-fg-muted on --env-color-bg-neutral-subtle-pressed over --env-color-bg-neutral-muted over --env-color-bg-page",
@@ -7771,6 +7921,13 @@
     "--env-color-bg-selected-hover on --env-color-bg-row-hover over catalogue-canvas",
     "--env-color-bg-selected-hover on catalogue-canvas",
     "--env-color-bg-selected-pressed on catalogue-canvas",
+    "--env-color-bg-switch-on on catalogue-canvas",
+    "--env-color-bg-switch-thumb on --env-color-bg-neutral-muted over catalogue-canvas",
+    "--env-color-bg-switch-thumb-hover on --env-color-bg-neutral-muted-hover over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-hover over catalogue-canvas",
+    "--env-color-bg-switch-thumb-on on --env-color-bg-switch-on-pressed over catalogue-canvas",
+    "--env-color-bg-switch-thumb-pressed on --env-color-bg-neutral-muted-pressed over catalogue-canvas",
     "--env-color-border-accent on --env-color-list-item-bg",
     "--env-color-border-accent on --env-color-list-item-bg",
     "--env-color-border-accent on catalogue-canvas",

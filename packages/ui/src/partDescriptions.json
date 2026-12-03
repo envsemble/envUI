@@ -928,7 +928,7 @@
     "Switch": {
       "--env-switch-container": "The track while off; the state layers lie over it.",
       "--env-switch-content": "The thumb while off, and the color of the state layers.",
-      "--env-switch-outline": "The track's ring while off.",
+      "--env-switch-outline": "The track's ring while off: none unless set, except at high contrast.",
       "--env-switch-selected": "The track while on; set, it takes state layers instead of the designed hover and press fills.",
       "--env-switch-selected-content": "The thumb while on."
     },

@@ -327,6 +327,33 @@
           "$value": "{contrast-high.color.bg.list-item.pressed}"
         }
       },
+      "switch": {
+        "on": {
+          "$root": {
+            "$value": "{color.bg.primary.emphasis}"
+          },
+          "hover": {
+            "$value": "{color.bg.primary.emphasis.hover}"
+          },
+          "pressed": {
+            "$value": "{color.bg.primary.emphasis.pressed}"
+          }
+        },
+        "thumb": {
+          "$root": {
+            "$value": "{color.border.default.pressed}"
+          },
+          "hover": {
+            "$value": "{color.fg.muted}"
+          },
+          "pressed": {
+            "$value": "{color.fg.muted}"
+          },
+          "on": {
+            "$value": "{color.fg.on-emphasis}"
+          }
+        }
+      },
       "row": {
         "hover": {
           "$value": "{contrast-high.color.bg.neutral.subtle.hover}"
@@ -476,6 +503,9 @@
       }
     },
     "border": {
+      "switch": {
+        "$value": "{color.border.default}"
+      },
       "default": {
         "$root": {
           "$value": "{contrast-high.color.border.default}"
