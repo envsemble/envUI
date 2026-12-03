@@ -257,7 +257,7 @@
       "primary": {
         "emphasis": {
           "$root": {
-            "$description": "The primary fill of chosen radios, checked checkboxes, switches that are on, the chosen calendar day, check marks, meters and spinners; paired with fg.on-emphasis. A saturated blue with white marks in light; in dark a lighter blue with dark marks, which keeps 3:1 against every surface, a selected row's too. Primary actions take color.bg.primary.strong.",
+            "$description": "The primary fill of chosen radios, checked checkboxes, the chosen calendar day, check marks, meters and spinners; paired with fg.on-emphasis. A saturated blue with white marks in light; in dark a lighter blue with dark marks, which keeps 3:1 against every surface, a selected row's too. Primary actions take color.bg.primary.strong.",
             "$value": "{palette.blue.60}"
           },
           "hover": {
@@ -669,6 +669,75 @@
           }
         }
       },
+      "switch": {
+        "on": {
+          "$root": {
+            "$description": "The track of a switch that is on. In light a dark neutral fill under a white thumb; in dark the track keeps the neutral fill of a switch that is off and the thumb lights up. The primary emphasis fill at high contrast.",
+            "$value": "{palette.gray.60}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          },
+          "hover": {
+            "$description": "The track of a switch that is on, under the pointer.",
+            "$value": "{palette.gray.65}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          },
+          "pressed": {
+            "$description": "The track of a switch that is on, while pressed.",
+            "$value": "{palette.gray.70}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          }
+        },
+        "thumb": {
+          "$root": {
+            "$description": "The thumb of a switch that is off: white in light, and in dark a faint layer of the text color over the track. Quiet at standard contrast, where the thumb’s side and the track’s fill say the state; the control color, color.fg.control, at high contrast.",
+            "$value": "{palette.neutral.0}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          },
+          "hover": {
+            "$description": "The thumb of a switch that is off, under the pointer.",
+            "$value": "{palette.neutral.0}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          },
+          "pressed": {
+            "$description": "The thumb of a switch that is off, while pressed.",
+            "$value": "{palette.neutral.0}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          },
+          "on": {
+            "$description": "The thumb of a switch that is on: white on the dark track in light, a light neutral on the track in dark.",
+            "$value": "{palette.neutral.0}",
+            "$extensions": {
+              "com.envsemble.envui": {
+                "component": "Switches"
+              }
+            }
+          }
+        }
+      },
       "row": {
         "hover": {
           "$description": "The state layer over a tree or table row under the pointer: clear over the row's surface, and a step below the selection, so the selected row always reads strongest.",
@@ -809,7 +878,7 @@
         "$value": "{palette.gray.45}"
       },
       "control": {
-        "$description": "The labels of navigation items, secondary buttons and Select options, the values of meters and sliders, and the thumb of a switch that is off.",
+        "$description": "The labels of navigation items, secondary buttons and Select options, and the values of meters and sliders.",
         "$value": "{palette.gray.75}"
       },
       "link": {
@@ -1076,7 +1145,7 @@
     "border": {
       "default": {
         "$root": {
-          "$description": "The boundary of a control that has no other edge: outlined fields and buttons, the track of a switch that is off. At least 3:1 on every surface.",
+          "$description": "The boundary of a control that has no other edge: outlined fields and buttons, and at high contrast the track of a switch that is off. At least 3:1 on every surface.",
           "$value": "{palette.gray.50}"
         },
         "hover": {
@@ -1280,6 +1349,19 @@
             "$ref": "#/palette/neutral/100/$value/components"
           },
           "alpha": 0.05
+        }
+      },
+      "switch": {
+        "$description": "The ring of a switch’s track while off: none at standard contrast, where the track is a fill alone; the control boundary at high contrast.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0, 0, 0],
+          "alpha": 0
+        },
+        "$extensions": {
+          "com.envsemble.envui": {
+            "component": "Switches"
+          }
         }
       }
     }

@@ -230,7 +230,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # The whole history, which Betterleaks scans.
+      # The whole history of the tested commit, which Betterleaks scans.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
@@ -244,7 +244,8 @@ jobs:
           curl -fsSL "https://github.com/betterleaks/betterleaks/releases/download/v${BETTERLEAKS_VERSION}/betterleaks_${BETTERLEAKS_VERSION}_linux_x64.tar.gz" -o "$archive"
           echo "${BETTERLEAKS_SHA256}  ${archive}" | sha256sum --check
           tar -xzf "$archive" -C "$RUNNER_TEMP"
-          "$RUNNER_TEMP/betterleaks" git . --redact
+          # Only the tested commit's history: a finding on another branch fails only that branch.
+          "$RUNNER_TEMP/betterleaks" git . --log-opts=HEAD --redact
 
   # The check the rulesets require on dev and main. It fails when any job above fails or is
   # cancelled, or is skipped although `Changes` did not skip it. `always()` rather than

@@ -5101,7 +5101,7 @@
         },
         {
           "property": "--env-switch-outline",
-          "description": "The track's ring while off."
+          "description": "The track's ring while off: none unless set, except at high contrast."
         },
         {
           "property": "--env-switch-selected",
