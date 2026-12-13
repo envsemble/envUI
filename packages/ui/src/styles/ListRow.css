@@ -34,17 +34,10 @@
     background: var(--_popup-row-highlight);
   }
   .env-list-row[data-selected] {
-    background: var(--env-color-bg-selected);
-    color: var(--env-color-fg-on-selected);
-  }
-  .env-list-row[data-selected]:is([data-highlighted], [data-popup-open]) {
-    background: var(--env-color-bg-selected-hover);
+    font-weight: var(--env-font-weight-medium);
   }
   .env-list-row:active:not([data-disabled], [aria-disabled='true']) {
     background: var(--env-color-bg-neutral-muted-pressed);
-  }
-  .env-list-row[data-selected]:active:not([data-disabled], [aria-disabled='true']) {
-    background: var(--env-color-bg-selected-pressed);
   }
   .env-list-row:is([data-disabled], [aria-disabled='true']) {
     color: var(--env-color-fg-disabled);
@@ -62,9 +55,6 @@
     --env-icon-size: var(--env-control-icon-size);
     order: 1;
     color: var(--env-color-bg-primary-emphasis);
-  }
-  .env-list-row[data-selected] .env-list-row-indicator {
-    color: var(--env-color-fg-on-selected);
   }
   .env-list-row-start {
     justify-content: center;
@@ -116,8 +106,7 @@
   }
 
   @media (forced-colors: active) {
-    .env-list-row:is([data-highlighted], [data-popup-open]),
-    .env-list-row[data-selected]:is([data-highlighted], [data-popup-open]) {
+    .env-list-row:is([data-highlighted], [data-popup-open]) {
       forced-color-adjust: none;
       background-color: Highlight;
       color: HighlightText;

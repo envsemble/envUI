@@ -78,6 +78,9 @@
   .env-command-palette-search:focus-within::after {
     border-color: var(--env-color-border-focus);
   }
+  [data-env-modality='pointer'] .env-command-palette-search:focus-within::after {
+    border-color: transparent;
+  }
   .env-command-palette-list {
     position: relative;
     flex: 0 1 auto;

@@ -3029,7 +3029,6 @@
           "attribute": "data-highlighted",
           "values": [],
           "parts": [
-            "env-menu-choice",
             "env-menu-item"
           ]
         },
@@ -3046,7 +3045,6 @@
           "attribute": "data-popup-open",
           "values": [],
           "parts": [
-            "env-menu-choice",
             "env-menu-item"
           ]
         },
@@ -5604,7 +5602,7 @@
         },
         {
           "property": "--env-text-field-indicator",
-          "description": "The edge while pressed and focused, and the caret."
+          "description": "The edge while focused from the keyboard, and the caret."
         }
       ]
     },
@@ -5649,7 +5647,7 @@
         },
         {
           "property": "--env-text-field-indicator",
-          "description": "The edge while pressed and focused, and the caret."
+          "description": "The edge while focused from the keyboard, and the caret."
         }
       ]
     },

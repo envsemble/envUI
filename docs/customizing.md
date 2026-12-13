@@ -266,7 +266,7 @@ envUI's styles sit in the `env` cascade layer, so the application's CSS outside 
 ### Menu
 
 - Parts: `env-menu`, `env-menu-choice`, `env-menu-group`, `env-menu-group-label`, `env-menu-header`, `env-menu-item`, `env-menu-item-description`, `env-menu-item-end`, `env-menu-item-indicator`, `env-menu-item-indicator-slot`, `env-menu-item-label`, `env-menu-item-shortcut`, `env-menu-item-start` (slot), `env-menu-item-text`, `env-menu-positioner`, `env-menu-separator`, `env-menu-submenu-chevron`, `env-menu-submenu-trigger`
-- States: `data-checked` on `env-menu-choice`; `data-disabled` on `env-menu-item`; `data-highlighted` on `env-menu-choice`, `env-menu-item`; `data-instant` (`group`); `data-popup-open` on `env-menu-choice`, `env-menu-item`; `data-tone` (`danger`, `neutral`) on `env-menu-item`
+- States: `data-checked` on `env-menu-choice`; `data-disabled` on `env-menu-item`; `data-highlighted` on `env-menu-item`; `data-instant` (`group`); `data-popup-open` on `env-menu-item`; `data-tone` (`danger`, `neutral`) on `env-menu-item`
 - Color properties: `--env-menu-item-container`, `--env-menu-item-content`, `--env-menu-item-icon`
 
 ### Menubar

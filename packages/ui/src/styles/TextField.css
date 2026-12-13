@@ -27,10 +27,6 @@
       var(--_text-field-edge) 40%,
       var(--_text-field-text)
     );
-    --_text-field-accent-pressed: var(
-      --env-text-field-indicator,
-      var(--env-color-border-primary-emphasis-pressed)
-    );
     --_field-height: var(--env-control-height);
     --_field-error-color: var(--env-color-fg-danger);
   }
@@ -70,10 +66,7 @@
       var(--env-color-border-primary-emphasis)
     );
     --_text-field-interaction-hover: var(--_text-field-edge-hover, var(--env-color-fg-muted));
-    --_text-field-interaction-pressed: var(
-      --_text-field-accent-pressed,
-      var(--env-color-border-primary-emphasis-pressed)
-    );
+    --_text-field-interaction-pressed: var(--_text-field-interaction-hover);
     --_text-field-border-color: var(--_text-field-border-base);
     --_text-field-frame-color: var(--_text-field-border-color);
     /* contrast: text-field-read-only */
@@ -110,11 +103,14 @@
     ) {
     --_text-field-border-color: var(--_text-field-interaction-pressed);
   }
-  .env-text-field-control:is(
+  .env-text-field-control:where(
     :focus-within,
     :has(> .env-text-field-input[aria-expanded='true']),
     [data-popup-open]
   ) {
+    --_text-field-border-color: var(--_text-field-interaction-hover);
+  }
+  .env-text-field-control:focus-within {
     --_text-field-border-color: var(--_text-field-interaction-color);
     box-shadow: inset 0 0 0
       calc(
@@ -122,6 +118,10 @@
           var(--env-control-border-width)
       )
       var(--_text-field-frame-color);
+  }
+  [data-env-modality='pointer'] .env-text-field-control:focus-within {
+    --_text-field-border-color: var(--_text-field-interaction-hover);
+    box-shadow: none;
   }
   .env-text-field-input {
     box-sizing: border-box;

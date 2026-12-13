@@ -6,6 +6,12 @@
   }
   .env-composer-surface {
     --_composer-border: var(--env-color-border-default);
+    /* contrast: composer-hover-edge */
+    --_composer-border-hover: color-mix(
+      in srgb,
+      var(--env-color-border-default-hover),
+      var(--env-color-fg-default) 40%
+    );
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas: 'input action';
@@ -121,16 +127,14 @@
   }
   @media (hover: hover) {
     .env-composer:not([data-disabled]) .env-composer-surface:hover {
-      /* contrast: composer-hover-edge */
-      --_composer-border: color-mix(
-        in srgb,
-        var(--env-color-border-default-hover),
-        var(--env-color-fg-default) 40%
-      );
+      --_composer-border: var(--_composer-border-hover);
     }
   }
   .env-composer-surface:has(> .env-composer-input:focus) {
     --_composer-border: var(--env-color-border-focus);
+  }
+  [data-env-modality='pointer'] .env-composer-surface:has(> .env-composer-input:focus) {
+    --_composer-border: var(--_composer-border-hover);
   }
   .env-composer[data-disabled] .env-composer-surface {
     cursor: default;

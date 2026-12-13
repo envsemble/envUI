@@ -20,6 +20,7 @@ import { Grid } from '../layout/Layout.js';
 import { Slot } from '../internal/layout/Slot.js';
 import { mergeRefs } from '../internal/react/setRef.js';
 import { useControllableState } from '../internal/react/useControllableState.js';
+import { useInputModality } from '../internal/react/useInputModality.js';
 import { useMessages } from '../internal/provider/EnvUIContext.js';
 import { composer as composerMessages } from '../foundations/messages/composer.js';
 import { useFormReset } from '../internal/field/useFormReset.js';
@@ -184,6 +185,7 @@ export function Composer({
   ...props
 }: ComposerProps) {
   const messages = useMessages('composer', composerMessages);
+  useInputModality();
   const generatedId = useId();
   const id = suppliedId ?? generatedId;
   const descriptionId = `${id}-description`;
