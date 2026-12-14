@@ -33,6 +33,22 @@ test('tokens carry high-contrast colors only when asked, which loads those theme
   assert.ok(high.flat().some((token) => token.lightHigh?.color && token.darkHigh?.color));
 });
 
+test('PowerShell, Python, batch and VBScript come out in more than one color', async () => {
+  const samples = {
+    powershell:
+      '# Lists the services\nGet-Service -Name "env*" | Where-Object { $_.Status -eq \'Running\' }',
+    python: 'def greet(name: str) -> str:\n    # Says hello.\n    return f"Hello, {name}"',
+    bat: '@echo off\nREM Builds the app\nset TARGET=release\nif exist build (echo %TARGET%)',
+    vb: '\' Greets the user\nDim name\nname = "World"\nMsgBox "Hello, " & name',
+  };
+  for (const [language, source] of Object.entries(samples)) {
+    const tokens = (await highlightCode(source, language)).flat();
+    assert.equal(tokens.map((token) => token.content).join(''), source.replaceAll('\n', ''));
+    const colors = new Set(tokens.map((token) => token.light.color));
+    assert.ok(colors.size > 1, `${language}: ${[...colors].join(', ')}`);
+  }
+});
+
 test('a token carries its colors in both code themes, its standard ones at high contrast where it has no high-contrast styles', () => {
   const token = (light, dark, lightHigh, darkHigh) => ({
     content: 'a',
@@ -99,7 +115,7 @@ test('every theme boundary sets the code colors codeColors.ts gives its theme', 
     for (const [, at, body] of css.matchAll(/^ {2}([^\n{]+) \{([^}]*)\}/gm))
       if (at === selector)
         for (const [, name, value] of body.matchAll(
-          /(--_code-(?:back|fore)ground[\w-]*): ([^;]+);/g,
+          /(--_code-(?:background|foreground|line-number)[\w-]*): ([^;]+);/g,
         ))
           properties[name] = value;
     return properties;
@@ -236,6 +252,22 @@ test('every highlighted token is readable on its code background, in code blocks
         `${scheme} ${contrast}: update codeColors.ts to the installed themes`,
       );
       assert.equal(theme.colors['editor.foreground'], foreground);
+      const lineNumber = github[scheme][contrast].colors['editorLineNumber.foreground'];
+      assert.equal(
+        colors.lineNumber,
+        readableReplacements(
+          [lineNumber],
+          blocks,
+          codeContrastTargets[contrast],
+          scheme === 'light' ? 'darker' : 'lighter',
+        )[lineNumber.toLowerCase()] ?? lineNumber,
+        `${scheme} ${contrast}: update the line number color in codeColors.ts to the installed themes`,
+      );
+      for (const block of blocks)
+        assert.ok(
+          wcagContrast(colors.lineNumber, block) >= target,
+          `${scheme} ${contrast} line number ${colors.lineNumber} on ${block}`,
+        );
       for (const surface of [...blocks, ...inlines])
         assert.ok(
           wcagContrast(foreground, surface) >= target,

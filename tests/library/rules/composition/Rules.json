@@ -226,6 +226,7 @@
           "content/CodeBlock.tsx",
           "content/HighlightedCodeBlock.tsx",
           "content/internal/CodeBlockFrame.tsx",
+          "content/internal/codeLines.tsx",
           "content/CodeDiff.tsx",
           "content/countDiffLines.ts",
           "content/internal/codeColors.ts",
