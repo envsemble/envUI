@@ -11,7 +11,8 @@ import type { CodeBlockProps } from './CodeBlock.js';
 export interface HighlightedCodeBlockProps extends CodeBlockProps {
   /**
    * The language to highlight: js, jsx, ts, tsx, java, json, html, xml, css, sql, sh, bash, yaml,
-   * md or ini, or their full names. Other values, and none, leave the source plain text.
+   * md, ini, ps1, psm1, psd1, pwsh, py, bat, cmd, vbs or vb, or their full names, such as
+   * powershell, python, batch or vbscript. Other values, and none, leave the source plain text.
    */
   language?: string;
 }

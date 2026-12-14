@@ -33,6 +33,22 @@ test('tokens carry high-contrast colors only when asked, which loads those theme
   assert.ok(high.flat().some((token) => token.lightHigh?.color && token.darkHigh?.color));
 });
 
+test('PowerShell, Python, batch and VBScript come out in more than one color', async () => {
+  const samples = {
+    powershell:
+      '# Lists the services\nGet-Service -Name "env*" | Where-Object { $_.Status -eq \'Running\' }',
+    python: 'def greet(name: str) -> str:\n    # Says hello.\n    return f"Hello, {name}"',
+    bat: '@echo off\nREM Builds the app\nset TARGET=release\nif exist build (echo %TARGET%)',
+    vb: '\' Greets the user\nDim name\nname = "World"\nMsgBox "Hello, " & name',
+  };
+  for (const [language, source] of Object.entries(samples)) {
+    const tokens = (await highlightCode(source, language)).flat();
+    assert.equal(tokens.map((token) => token.content).join(''), source.replaceAll('\n', ''));
+    const colors = new Set(tokens.map((token) => token.light.color));
+    assert.ok(colors.size > 1, `${language}: ${[...colors].join(', ')}`);
+  }
+});
+
 test('a token carries its colors in both code themes, its standard ones at high contrast where it has no high-contrast styles', () => {
   const token = (light, dark, lightHigh, darkHigh) => ({
     content: 'a',

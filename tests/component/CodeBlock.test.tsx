@@ -64,3 +64,14 @@ test('CodeBlock shows its source as plain text, HighlightedCodeBlock colors it b
     .toBeGreaterThan(1);
   expect(highlighted.element().querySelector('code')!.textContent).toBe('const answer = 42;');
 });
+
+test('HighlightedCodeBlock colors PowerShell, Python, batch and VBScript by their file extensions', async () => {
+  mount(fixture);
+  for (const [language, script] of Object.entries(fixture.scripts)) {
+    const code = page.getByTestId(language).element().querySelector('code')!;
+    await expect
+      .poll(() => new Set([...code.children].map((token) => getComputedStyle(token).color)).size)
+      .toBeGreaterThan(1);
+    expect(code.textContent).toBe(script);
+  }
+});

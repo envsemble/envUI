@@ -5,6 +5,13 @@ export const mount = 'standalone';
 
 const source = 'npm install @envsemble/envui\nnpm run build';
 
+export const scripts = {
+  ps1: 'Get-Service -Name "env*" | Where-Object { $_.Status -eq 1 }',
+  py: 'def greet(name):\n    return f"Hello, {name}"',
+  cmd: '@echo off\nset TARGET=release',
+  vbs: 'Dim name\nname = "World"',
+};
+
 export default function CodeBlockFixture() {
   return (
     <Column gap={4}>
@@ -14,6 +21,11 @@ export default function CodeBlockFixture() {
       <HighlightedCodeBlock language="ts" label="answer.ts" data-testid="highlighted">
         {'const answer = 42;'}
       </HighlightedCodeBlock>
+      {Object.entries(scripts).map(([language, script]) => (
+        <HighlightedCodeBlock key={language} language={language} data-testid={language}>
+          {script}
+        </HighlightedCodeBlock>
+      ))}
       <EnvUIProvider
         messages={{
           codeBlock: {
