@@ -63,6 +63,14 @@
   .env-description-list[data-controls] .env-description-list-label {
     padding-block: calc((var(--env-control-height-sm) - 1lh) / 2);
   }
+  .env-description-list[data-controls] .env-description-list-item:where(:has(textarea)) {
+    align-items: baseline;
+  }
+  .env-description-list[data-controls]
+    .env-description-list-item:where(:has(textarea))
+    .env-description-list-label {
+    padding-block: 0;
+  }
   .env-description-list[data-controls][data-layout='stacked'] .env-description-list-label {
     padding-block: 0;
   }
