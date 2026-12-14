@@ -137,7 +137,7 @@ test('with nothing chosen, clearing the query highlights the first option again'
   await expect.poll(highlighted).toEqual(['Quarterly report']);
 });
 
-test('arrows move the highlight from the chosen option, which shows the selection and a check mark, and the chevron turns as it opens and closes the popup', async () => {
+test('arrows move the highlight from the chosen option, which shows its check mark without a fill of its own, and the chevron turns as it opens and closes the popup', async () => {
   const owner = field('Owner light');
   focus(owner);
   await keyboard.press('ArrowDown');
@@ -151,13 +151,10 @@ test('arrows move the highlight from the chosen option, which shows the selectio
   expect(list().element().querySelectorAll('.env-combobox-item-indicator svg')).toHaveLength(1);
   await keyboard.press('ArrowDown');
   await expect.poll(highlighted).toEqual(['Taylor Brooks']);
-  const probe = document.createElement('div');
-  probe.style.backgroundColor = 'var(--env-color-bg-selected)';
-  probe.style.color = 'var(--env-color-fg-on-selected)';
-  riley.element().append(probe);
-  const selection = [css(probe, 'background-color'), css(probe, 'color')];
-  probe.remove();
-  await expect.poll(() => [css(riley, 'background-color'), css(riley, 'color')]).toEqual(selection);
+  await expect.poll(() => css(riley, 'background-color')).toBe('rgba(0, 0, 0, 0)');
+  await expect
+    .poll(() => css(option('Taylor Brooks'), 'background-color'))
+    .not.toBe('rgba(0, 0, 0, 0)');
   await keyboard.press('ArrowUp');
   await keyboard.press('ArrowUp');
   await expect.poll(highlighted).toEqual(['Jordan Park']);
@@ -218,6 +215,35 @@ test(
     expect(value(owner)()).not.toBe('X');
   },
 );
+
+test('a field pressed into keeps a neutral single edge while it is typed in and open, and reached with Tab it shows the focus frame', async () => {
+  const owner = field('Owner light');
+  const well = wellOf(owner);
+  const probe = document.createElement('div');
+  probe.style.color = 'var(--env-color-border-primary-emphasis)';
+  well.append(probe);
+  const accent = css(probe, 'color');
+  probe.remove();
+  const modality = () => document.documentElement.dataset.envModality;
+  await press(input(owner));
+  await isFocused(owner);
+  expect(modality()).toBe('pointer');
+  await keyboard.type('R');
+  await opened();
+  expect(modality()).toBe('pointer');
+  await animationsDone(well);
+  expect(css(well, 'box-shadow')).toBe('none');
+  expect(css(well, 'border-top-color')).not.toBe(accent);
+  await keyboard.press('Escape');
+  await closed();
+  await keyboard.press('Tab');
+  expect(modality()).toBe('keyboard');
+  await keyboard.press('Shift+Tab');
+  await isFocused(owner);
+  await expect.poll(() => css(well, 'box-shadow')).toContain('inset');
+  await animationsDone(well);
+  expect(css(well, 'border-top-color')).toBe(accent);
+});
 
 test('the list opens 8 px clear of the field, at its start edge, and small fields line up with small buttons and open the one popup', async () => {
   const owner = field('Owner light');

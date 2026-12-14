@@ -13,7 +13,7 @@ const cssGzipBudgets = {
 };
 
 const firstLoadJsBudgets = [
-  { set: 'Typical app, envUI’s own code', measure: 'gzip', budget: 35750 },
+  { set: 'Typical app, envUI’s own code', measure: 'gzip', budget: 36000 },
   { set: 'Everything, envUI’s own code', measure: 'gzip', budget: 115200 },
   { set: 'Theme + Button + Icon', measure: 'minified', budget: 6050 },
 ];
@@ -22,8 +22,8 @@ const componentOwnCodeMinifiedBudgets = {
   Tooltip: 16400,
   Popover: 10450,
   Menu: 19450,
-  Select: 21200,
-  TextField: 9200,
+  Select: 21800,
+  TextField: 9700,
   Alert: 11650,
 };
 

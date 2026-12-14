@@ -273,12 +273,7 @@ test('a small Select has a small trigger, and its popup has the menus anatomy wi
   expect(indicator.x).toBeGreaterThanOrEqual(label(starter).right - 1);
   await keyboard.press('ArrowDown');
   await isFocused(team);
-  const selected = document.createElement('div');
-  selected.style.backgroundColor = 'var(--env-color-bg-selected)';
-  starter.element().append(selected);
-  const selectedFill = getComputedStyle(selected).backgroundColor;
-  selected.remove();
-  await expect.poll(() => css(starter, 'background-color')).toBe(selectedFill);
+  await expect.poll(() => css(starter, 'background-color')).toBe('rgba(0, 0, 0, 0)');
   expect(css(team, 'outline-color')).toBe('rgba(0, 0, 0, 0)');
   await expect.poll(() => css(team, 'background-color')).not.toBe('rgba(0, 0, 0, 0)');
   await keyboard.press('Enter');

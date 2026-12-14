@@ -6,6 +6,7 @@ import { ControlDefaults } from '../control/ControlDefaults.js';
 import { Slot } from '../layout/Slot.js';
 import { classNames } from '../classNames.js';
 import { fieldPartIds } from './useFieldControl.js';
+import { useInputModality } from '../react/useInputModality.js';
 import { flag } from '../flag.js';
 import type {
   FieldAffixProps,
@@ -101,6 +102,7 @@ export function FieldFrame({
   FieldSizeProps &
   FieldAffixProps &
   FieldFrameOwnProps) {
+  useInputModality();
   const ids = fieldPartIds(id);
   return (
     <Field.Root

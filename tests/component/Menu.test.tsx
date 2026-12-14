@@ -453,14 +453,10 @@ test('menu groups, radio and checkbox items keep their choice', async () => {
   const name = menu.getByRole('menuitemradio', { name: 'Name' });
   const date = menu.getByRole('menuitemradio', { name: 'Date' });
   await expect.element(name).toHaveAttribute('aria-checked', 'true');
-  const [selected, onSelected] = tokenColors(menu, [
-    '--env-color-bg-selected',
-    '--env-color-fg-on-selected',
-  ]);
   const look = (item: Locator) => [css(item, 'background-color'), css(item, 'color')];
   await expect.element(menu).not.toHaveAttribute('data-starting-style');
   await mouse.move(0, 0);
-  await expect.poll(() => look(name)).toEqual([selected, onSelected]);
+  await expect.poll(() => look(name)).toEqual(look(date));
   await isShown(page.elementLocator(name.element().querySelector('.env-menu-item-indicator')!));
   expect(look(date)[0]).toBe('rgba(0, 0, 0, 0)');
   await expect.element(date).toHaveAccessibleDescription('Most recently changed first');

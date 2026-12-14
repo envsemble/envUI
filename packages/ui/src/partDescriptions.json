@@ -936,13 +936,13 @@
       "--env-text-field-container": "The well behind the entered text.",
       "--env-text-field-content": "The entered text.",
       "--env-text-field-outline": "The edge at rest, which darkens toward the text under the pointer.",
-      "--env-text-field-indicator": "The edge while pressed and focused, and the caret."
+      "--env-text-field-indicator": "The edge while focused from the keyboard, and the caret."
     },
     "Textarea": {
       "--env-text-field-container": "The well behind the entered text.",
       "--env-text-field-content": "The entered text.",
       "--env-text-field-outline": "The edge at rest, which darkens toward the text under the pointer.",
-      "--env-text-field-indicator": "The edge while pressed and focused, and the caret."
+      "--env-text-field-indicator": "The edge while focused from the keyboard, and the caret."
     },
     "ToastProvider": {
       "--env-toast-container": "The fill, in place of the tone; set, the dismiss button's states are state layers over it.",

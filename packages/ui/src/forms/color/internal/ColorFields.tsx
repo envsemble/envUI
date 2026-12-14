@@ -11,6 +11,7 @@ import {
 } from '@react-stately/color';
 import { useLocale } from '@react-aria/i18n';
 import type { ColorFormat } from './colorValue.js';
+import { useInputModality } from '../../../internal/react/useInputModality.js';
 import '../../../styles/Base.css';
 import '../../../styles/ColorPicker.css';
 
@@ -105,6 +106,7 @@ export function ColorFields({
   channelLetters,
   ...field
 }: ColorFieldsProps) {
+  useInputModality();
   return (
     <div className="env-color-picker-fields">
       {format === 'hex' ? (

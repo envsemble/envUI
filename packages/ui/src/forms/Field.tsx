@@ -7,6 +7,7 @@ import { classNames } from '../internal/classNames.js';
 import { Grid, Row } from '../layout/Layout.js';
 import { withDisplayName } from '../internal/react/withDisplayName.js';
 import { renderElement } from '../internal/react/renderElement.js';
+import { useInputModality } from '../internal/react/useInputModality.js';
 import type { ControlSize } from '../foundations/Theme.js';
 import '../styles/Base.css';
 import '../styles/Field.css';
@@ -60,6 +61,7 @@ export type ControlProps = Omit<ComponentProps<typeof BaseField.Control>, 'class
  * control styles itself; the class env-field-control gives it the field's outline.
  */
 function Control({ className, size, ...props }: ControlProps) {
+  useInputModality();
   return (
     <BaseField.Control
       {...props}
