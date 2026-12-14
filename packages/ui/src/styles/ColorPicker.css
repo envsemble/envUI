@@ -173,6 +173,9 @@
     box-shadow: inset 0 0 0 calc(2 * var(--env-control-border-width))
       var(--env-color-border-primary-emphasis);
   }
+  [data-env-modality='pointer'] .env-color-picker-field:focus-within {
+    box-shadow: none;
+  }
   .env-color-picker-field-label {
     flex-shrink: 0;
     color: var(--env-color-fg-muted);
@@ -299,7 +302,7 @@
     --_color-picker-button-fill: var(--env-color-bg-neutral-subtle-pressed);
   }
   .env-color-picker-button[aria-expanded='true'] {
-    --_color-picker-button-border: var(--env-color-border-primary-emphasis);
+    --_color-picker-button-border: var(--env-color-border-default-pressed);
   }
   .env-color-picker-button:focus-visible {
     outline: 2px solid var(--env-color-border-focus);

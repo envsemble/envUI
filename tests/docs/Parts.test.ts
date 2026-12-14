@@ -28,10 +28,7 @@ test('a component lists its root, its part classes and the states it is styled b
   assert.deepEqual(state(component('Badge'), 'data-variant').values, ['outline', 'soft', 'solid']);
   assert.deepEqual(state(card, 'data-actions').values, ['']);
   assert.ok(component('Avatar').parts.some((part) => part.class === 'env-avatar-fallback-person'));
-  assert.deepEqual(state(component('Menu'), 'data-highlighted')?.parts, [
-    'env-menu-choice',
-    'env-menu-item',
-  ]);
+  assert.deepEqual(state(component('Menu'), 'data-highlighted')?.parts, ['env-menu-item']);
   assert.equal(component('Dialog').root, 'env-dialog');
 });
 
@@ -261,13 +258,7 @@ const stateAttributeParts = {
     'env-list-row',
     'env-select-item',
   ],
-  'data-highlighted': [
-    'env-list-row',
-    'env-menu-choice',
-    'env-menu-item',
-    'env-select-item',
-    'env-tree-item',
-  ],
+  'data-highlighted': ['env-list-row', 'env-menu-item', 'env-select-item', 'env-tree-item'],
 };
 
 test('each of the four state attributes keeps one meaning, on the parts reviewed for it', () => {

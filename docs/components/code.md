@@ -39,6 +39,7 @@ examples:
     role: overview
     caption: 'Code: a command, a value or a file name inside a sentence.'
   WrapLongLines: example
+  LineNumbers: example
   PackageManagers: example
   CodeBlockAnatomy: anatomy
   PlainOutput: example
@@ -53,6 +54,12 @@ examples:
 ### Long lines
 
 ```tsx figure=WrapLongLines motion
+
+```
+
+### Line numbers
+
+```tsx figure=LineNumbers
 
 ```
 

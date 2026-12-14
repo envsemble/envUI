@@ -19,6 +19,7 @@ import { useCopy } from '../../internal/react/useCopy.js';
 import { flag } from '../../internal/flag.js';
 import { Slot } from '../../internal/layout/Slot.js';
 import { rendersContent } from '../../internal/react/rendersContent.js';
+import { sourceLines } from './codeLines.js';
 import '../../styles/Base.css';
 import '../../styles/Code.css';
 
@@ -29,6 +30,7 @@ export interface CodeBlockFrameProps extends Omit<ComponentPropsWithRef<'div'>, 
   headerEnd: ReactNode;
   copyable: boolean;
   wrap: boolean;
+  lineNumbers: boolean;
   preRef?: RefObject<HTMLPreElement | null>;
   children: ReactNode;
 }
@@ -50,6 +52,7 @@ export function CodeBlockFrame({
   headerEnd,
   copyable,
   wrap,
+  lineNumbers,
   preRef: givenPreRef,
   children,
   className,
@@ -77,7 +80,12 @@ export function CodeBlockFrame({
     />
   );
   return (
-    <div {...props} className={classNames('env-code-block', className)} data-wrap={flag(wrap)}>
+    <div
+      {...props}
+      className={classNames('env-code-block', className)}
+      data-wrap={flag(wrap)}
+      data-line-numbers={flag(lineNumbers)}
+    >
       {(labelled || copyable || hasHeaderEnd) && (
         <Row wrap align="center" justify="between" gap={4} className="env-code-block-header">
           <span id={labelled ? labelId : undefined}>{label ?? language ?? messages.title}</span>
@@ -101,7 +109,19 @@ export function CodeBlockFrame({
           labelled ? undefined : messages.label({ language: language ?? messages.plainText })
         }
       >
-        <code>{children}</code>
+        <code
+          style={
+            lineNumbers
+              ? {
+                  '--_code-block-line-number-digits': String(
+                    String(sourceLines(source).length).length,
+                  ),
+                }
+              : undefined
+          }
+        >
+          {children}
+        </code>
       </pre>
       {copyable && (
         <span className="env-code-block-copy-status" role="status">

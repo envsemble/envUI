@@ -962,11 +962,24 @@
           "slot": true
         },
         {
+          "class": "env-code-block-line",
+          "description": "One line of the source with its number before it, when lineNumbers is set."
+        },
+        {
           "class": "env-code-block-token",
           "description": "One highlighted piece of the source, in its syntax color."
         }
       ],
       "states": [
+        {
+          "attribute": "data-line-numbers",
+          "values": [
+            ""
+          ],
+          "parts": [
+            "env-code-block"
+          ]
+        },
         {
           "attribute": "data-wrap",
           "values": [
@@ -3029,7 +3042,6 @@
           "attribute": "data-highlighted",
           "values": [],
           "parts": [
-            "env-menu-choice",
             "env-menu-item"
           ]
         },
@@ -3046,7 +3058,6 @@
           "attribute": "data-popup-open",
           "values": [],
           "parts": [
-            "env-menu-choice",
             "env-menu-item"
           ]
         },
@@ -5604,7 +5615,7 @@
         },
         {
           "property": "--env-text-field-indicator",
-          "description": "The edge while pressed and focused, and the caret."
+          "description": "The edge while focused from the keyboard, and the caret."
         }
       ]
     },
@@ -5649,7 +5660,7 @@
         },
         {
           "property": "--env-text-field-indicator",
-          "description": "The edge while pressed and focused, and the caret."
+          "description": "The edge while focused from the keyboard, and the caret."
         }
       ]
     },

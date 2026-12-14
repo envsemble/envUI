@@ -23,6 +23,7 @@ interface CodeColors {
   block: CodeLayer;
   inline: CodeLayer;
   foreground: string;
+  lineNumber: string;
 }
 
 const lightThemeText = '#1f1f22';
@@ -36,12 +37,14 @@ const colorsOfShikiGithubThemes: Record<ColorScheme, Record<CodeContrast, CodeCo
       block: { color: lightThemeText, alpha: 0.06 },
       inline: { color: lightThemeText, alpha: 0.1 },
       foreground: '#1f2328',
+      lineNumber: '#5a626c',
     },
     high: {
       surfaces: ['#f1f1f3', '#f5f5f7', '#f8f8fa', '#ffffff'],
       block: { color: lightThemeText, alpha: 0.06 },
       inline: { color: lightThemeText, alpha: 0.06 },
       foreground: '#0e1116',
+      lineNumber: '#424a54',
     },
   },
   dark: {
@@ -50,12 +53,14 @@ const colorsOfShikiGithubThemes: Record<ColorScheme, Record<CodeContrast, CodeCo
       block: { color: darkThemeText, alpha: 0.05 },
       inline: { color: darkThemeText, alpha: 0.125 },
       foreground: '#b2c0cd',
+      lineNumber: '#a0acba',
     },
     high: {
       surfaces: ['#1e1f21', '#28292b', '#303234', '#343638'],
       block: { color: darkHighContrastEditorBackground, alpha: 1 },
       inline: { color: darkThemeText, alpha: 0.08 },
       foreground: '#f0f3f6',
+      lineNumber: '#9ea7b3',
     },
   },
 };
@@ -98,6 +103,8 @@ export function codeThemeStyle(theme: ColorScheme): CSSProperties {
     '--_code-background-high': layerColor(high.block),
     '--_code-foreground': standard.foreground,
     '--_code-foreground-high': high.foreground,
+    '--_code-line-number': standard.lineNumber,
+    '--_code-line-number-high': high.lineNumber,
     colorScheme: theme,
   };
 }

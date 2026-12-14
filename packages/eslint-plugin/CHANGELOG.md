@@ -1,5 +1,9 @@
 # @envsemble/eslint-plugin-envui
 
+## 3.3.0 — 2026-12-14
+
+No changes in this release.
+
 ## 3.2.0 — 2026-12-03
 
 No changes in this release.

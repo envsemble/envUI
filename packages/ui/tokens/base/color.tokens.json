@@ -1194,7 +1194,7 @@
         },
         "emphasis": {
           "$root": {
-            "$description": "The active border and label of a focused field, and today’s ring in a calendar.",
+            "$description": "The border of a field focused from the keyboard, and today’s ring in a calendar.",
             "$value": "{palette.blue.50}"
           },
           "hover": {

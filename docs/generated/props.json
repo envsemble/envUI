@@ -1003,6 +1003,13 @@
           "required": false,
           "default": "false",
           "description": "Wraps long lines instead of scrolling them; false by default."
+        },
+        {
+          "name": "lineNumbers",
+          "type": "boolean",
+          "required": false,
+          "default": "false",
+          "description": "Numbers the lines from 1 in a gutter at their start, as an editor does, such as for a file shown in full. The numbers are not part of the text: selecting and copying gives the source alone. A line ending that closes the source starts no numbered line; false by default."
         }
       ],
       "native": [
@@ -3670,7 +3677,7 @@
           "name": "language",
           "type": "string",
           "required": false,
-          "description": "The language to highlight: js, jsx, ts, tsx, java, json, html, xml, css, sql, sh, bash, yaml, md or ini, or their full names. Other values, and none, leave the source plain text."
+          "description": "The language to highlight: js, jsx, ts, tsx, java, json, html, xml, css, sql, sh, bash, yaml, md, ini, ps1, psm1, psd1, pwsh, py, bat, cmd, vbs or vb, or their full names, such as powershell, python, batch or vbscript. Other values, and none, leave the source plain text."
         },
         {
           "name": "children",
@@ -3703,6 +3710,13 @@
           "required": false,
           "default": "false",
           "description": "Wraps long lines instead of scrolling them; false by default."
+        },
+        {
+          "name": "lineNumbers",
+          "type": "boolean",
+          "required": false,
+          "default": "false",
+          "description": "Numbers the lines from 1 in a gutter at their start, as an editor does, such as for a file shown in full. The numbers are not part of the text: selecting and copying gives the source alone. A line ending that closes the source starts no numbered line; false by default."
         }
       ],
       "native": [

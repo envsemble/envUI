@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.3.0 — 2026-12-14
+
+A minor release: code blocks number their lines and highlight PowerShell, Python, batch and VBScript, and the blue focus frame shows only for keyboard navigation.
+
+### Minor Changes
+
+- CodeBlock and HighlightedCodeBlock take `lineNumbers`, which numbers the lines from 1 in a gutter at their start, as an editor does, for a file shown in full. The numbers are not part of the text: selecting and copying the code gives the source alone. With `wrap`, a wrapped line continues after the gutter. A line ending that closes the source starts no numbered line.
+- HighlightedCodeBlock now highlights PowerShell, Python, Windows batch files and VBScript. Name the `language` as `powershell`, `ps1`, `psm1`, `psd1` or `pwsh`; `python` or `py`; `bat`, `batch` or `cmd`; and `vbscript`, `vbs` or `vb`. The highlighter loads with the first block, as before, and its download grows by about 17 kB gzipped.
+- The blue focus frame now shows only when people move with the keyboard. A text field, text area, Combobox, Select, DatePicker, TimePicker, Field control, ColorPicker field, Composer or CommandPalette search that is clicked or tapped, or whose list has taken focus, keeps a single neutral edge, the color it takes under the pointer; reached with <kbd>Tab</kbd>, it shows the blue frame as before. An invalid field keeps its red edge. Typing in a field doesn't bring the frame back. Before the page's scripts run, the frame shows on focus as it did.
+
+  A chosen option is quieter than the one under the pointer or the arrow keys: in Combobox and Select lists and in Menu's radio items it shows its check mark and medium text without a fill, and only the highlighted option takes the highlight fill. ColorPicker's button no longer turns blue while its popover is open, and DropZone's dashed edge stays neutral under the pointer.
+
+  `--env-text-field-indicator` now colors the edge only while the field is focused from the keyboard, and the caret; a pressed field takes the pointer's neutral edge.
+
+### Patch Changes
+
+- In a DescriptionList with `controls`, a label beside a text area now sits on its first line, as it does beside a one-line field.
+
 ## 3.2.0 — 2026-12-03
 
 A minor release: Switch becomes a rounded rectangle with a wide thumb, in neutral colors, to match buttons and fields.

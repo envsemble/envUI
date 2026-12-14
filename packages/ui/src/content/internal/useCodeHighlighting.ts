@@ -26,6 +26,19 @@ const languageAliases: Record<string, string> = {
   md: 'markdown',
   markdown: 'markdown',
   ini: 'ini',
+  powershell: 'powershell',
+  pwsh: 'powershell',
+  ps1: 'powershell',
+  psm1: 'powershell',
+  psd1: 'powershell',
+  python: 'python',
+  py: 'python',
+  bat: 'bat',
+  batch: 'bat',
+  cmd: 'bat',
+  vbscript: 'vb',
+  vbs: 'vb',
+  vb: 'vb',
 };
 
 const maxHighlightedSourceLength = 50_000;

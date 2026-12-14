@@ -80,10 +80,19 @@
       --_field-control-border: var(--env-color-fg-muted);
     }
   }
-  .env-field-control:focus-visible,
-  .env-field-control:focus-within {
+  .env-field-control:is(:focus-visible, :focus-within) {
     --_field-control-border: var(--env-color-border-primary-emphasis);
     box-shadow: inset 0 0 0 var(--env-control-border-width) var(--_field-control-border);
+  }
+  [data-env-modality='pointer'] .env-field-control:is(:focus-visible, :focus-within) {
+    box-shadow: none;
+  }
+  [data-env-modality='pointer']
+    .env-field-control:is(:focus-visible, :focus-within):not(
+      [data-invalid],
+      [aria-invalid='true']
+    ) {
+    --_field-control-border: var(--env-color-fg-muted);
   }
   .env-field-control:is([data-invalid], [aria-invalid='true']) {
     --_field-control-border: var(--env-color-fg-danger);

@@ -13,6 +13,10 @@ import shell from '@shikijs/langs/shellscript';
 import yaml from '@shikijs/langs/yaml';
 import markdown from '@shikijs/langs/markdown';
 import ini from '@shikijs/langs/ini';
+import powershell from '@shikijs/langs/powershell';
+import python from '@shikijs/langs/python';
+import bat from '@shikijs/langs/bat';
+import vb from '@shikijs/langs/vb';
 import { codeThemeName } from './codeColors.js';
 import { codeTheme } from './codeThemes.js';
 
@@ -70,6 +74,10 @@ export async function highlightCode(
         yaml,
         markdown,
         ini,
+        powershell,
+        python,
+        bat,
+        vb,
       ],
     }))().catch((error: unknown) => {
     highlighter = undefined;
