@@ -115,7 +115,7 @@ test('every theme boundary sets the code colors codeColors.ts gives its theme', 
     for (const [, at, body] of css.matchAll(/^ {2}([^\n{]+) \{([^}]*)\}/gm))
       if (at === selector)
         for (const [, name, value] of body.matchAll(
-          /(--_code-(?:back|fore)ground[\w-]*): ([^;]+);/g,
+          /(--_code-(?:background|foreground|line-number)[\w-]*): ([^;]+);/g,
         ))
           properties[name] = value;
     return properties;
@@ -252,6 +252,22 @@ test('every highlighted token is readable on its code background, in code blocks
         `${scheme} ${contrast}: update codeColors.ts to the installed themes`,
       );
       assert.equal(theme.colors['editor.foreground'], foreground);
+      const lineNumber = github[scheme][contrast].colors['editorLineNumber.foreground'];
+      assert.equal(
+        colors.lineNumber,
+        readableReplacements(
+          [lineNumber],
+          blocks,
+          codeContrastTargets[contrast],
+          scheme === 'light' ? 'darker' : 'lighter',
+        )[lineNumber.toLowerCase()] ?? lineNumber,
+        `${scheme} ${contrast}: update the line number color in codeColors.ts to the installed themes`,
+      );
+      for (const block of blocks)
+        assert.ok(
+          wcagContrast(colors.lineNumber, block) >= target,
+          `${scheme} ${contrast} line number ${colors.lineNumber} on ${block}`,
+        );
       for (const surface of [...blocks, ...inlines])
         assert.ok(
           wcagContrast(foreground, surface) >= target,

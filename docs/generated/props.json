@@ -1003,6 +1003,13 @@
           "required": false,
           "default": "false",
           "description": "Wraps long lines instead of scrolling them; false by default."
+        },
+        {
+          "name": "lineNumbers",
+          "type": "boolean",
+          "required": false,
+          "default": "false",
+          "description": "Numbers the lines from 1 in a gutter at their start, as an editor does, such as for a file shown in full. The numbers are not part of the text: selecting and copying gives the source alone. A line ending that closes the source starts no numbered line; false by default."
         }
       ],
       "native": [
@@ -3703,6 +3710,13 @@
           "required": false,
           "default": "false",
           "description": "Wraps long lines instead of scrolling them; false by default."
+        },
+        {
+          "name": "lineNumbers",
+          "type": "boolean",
+          "required": false,
+          "default": "false",
+          "description": "Numbers the lines from 1 in a gutter at their start, as an editor does, such as for a file shown in full. The numbers are not part of the text: selecting and copying gives the source alone. A line ending that closes the source starts no numbered line; false by default."
         }
       ],
       "native": [

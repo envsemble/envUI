@@ -12,6 +12,21 @@ export const scripts = {
   vbs: 'Dim name\nname = "World"',
 };
 
+export const file = [
+  "import { readFile } from 'node:fs/promises';",
+  '',
+  'export async function readSettings(path: string) {',
+  "  const text = await readFile(path, 'utf8');",
+  '  const settings = JSON.parse(text) as { description: string; notifications: boolean; theme: string };',
+  '  return settings;',
+  '}',
+  '',
+  'export function describe(settings: { description: string }) {',
+  '  return settings.description.trim();',
+  '}',
+  '',
+].join('\n');
+
 export default function CodeBlockFixture() {
   return (
     <Column gap={4}>
@@ -26,6 +41,15 @@ export default function CodeBlockFixture() {
           {script}
         </HighlightedCodeBlock>
       ))}
+      <HighlightedCodeBlock language="ts" label="settings.ts" lineNumbers data-testid="numbered">
+        {file}
+      </HighlightedCodeBlock>
+      <CodeBlock lineNumbers data-testid="numbered-plain">
+        {file}
+      </CodeBlock>
+      <CodeBlock lineNumbers wrap data-testid="numbered-wrapped" style={{ inlineSize: '20rem' }}>
+        {file}
+      </CodeBlock>
       <EnvUIProvider
         messages={{
           codeBlock: {

@@ -125,8 +125,8 @@ envUI's styles sit in the `env` cascade layer, so the application's CSS outside 
 
 ### CodeBlock
 
-- Parts: `env-code-block`, `env-code-block-copy-status`, `env-code-block-header`, `env-code-block-header-end` (slot), `env-code-block-token`
-- States: `data-wrap`
+- Parts: `env-code-block`, `env-code-block-copy-status`, `env-code-block-header`, `env-code-block-header-end` (slot), `env-code-block-line`, `env-code-block-token`
+- States: `data-line-numbers`; `data-wrap`
 
 ### CodeDiff
 

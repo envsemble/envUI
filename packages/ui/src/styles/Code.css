@@ -7,12 +7,16 @@
     --_code-background-high: rgb(31 31 34 / 0.06);
     --_code-foreground: #1f2328;
     --_code-foreground-high: #0e1116;
+    --_code-line-number: #5a626c;
+    --_code-line-number-high: #424a54;
   }
   .env-theme[data-env-theme='dark'] {
     --_code-background: rgb(232 234 238 / 0.05);
     --_code-background-high: #0a0c10;
     --_code-foreground: #b2c0cd;
     --_code-foreground-high: #f0f3f6;
+    --_code-line-number: #a0acba;
+    --_code-line-number-high: #9ea7b3;
   }
   /* stylelint-enable color-no-hex, declaration-property-value-disallowed-list */
   .env-code,
@@ -74,6 +78,27 @@
   .env-code-block[data-wrap] pre {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
+  }
+  .env-code-block[data-line-numbers] code {
+    --_code-block-line-number-width: calc(var(--_code-block-line-number-digits) * 1ch);
+
+    display: block;
+    counter-reset: env-code-block-line;
+  }
+  .env-code-block-line {
+    --_code-line-number-now: var(--_theme-high-contrast) var(--_code-line-number-high);
+
+    display: grid;
+    grid-template-columns: var(--_code-block-line-number-width) 1fr;
+    column-gap: var(--env-space-4);
+    counter-increment: env-code-block-line;
+  }
+  .env-code-block-line::before {
+    content: counter(env-code-block-line);
+    content: counter(env-code-block-line) / '';
+    color: var(--_code-line-number-now, var(--_code-line-number));
+    text-align: end;
+    user-select: none;
   }
   .env-code-block pre,
   .env-code-block-header {

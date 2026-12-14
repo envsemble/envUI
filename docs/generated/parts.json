@@ -962,11 +962,24 @@
           "slot": true
         },
         {
+          "class": "env-code-block-line",
+          "description": "One line of the source with its number before it, when lineNumbers is set."
+        },
+        {
           "class": "env-code-block-token",
           "description": "One highlighted piece of the source, in its syntax color."
         }
       ],
       "states": [
+        {
+          "attribute": "data-line-numbers",
+          "values": [
+            ""
+          ],
+          "parts": [
+            "env-code-block"
+          ]
+        },
         {
           "attribute": "data-wrap",
           "values": [

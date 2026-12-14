@@ -168,6 +168,7 @@
       "env-code-block-copy-status": "The announcement that the code was copied.",
       "env-code-block-header": "The row above the code: its label, such as a file name, and the copy button.",
       "env-code-block-header-end": "The slot of the content at the end of the heading, before the copy button.",
+      "env-code-block-line": "One line of the source with its number before it, when lineNumbers is set.",
       "env-code-block-token": "One highlighted piece of the source, in its syntax color."
     },
     "CodeDiff": {

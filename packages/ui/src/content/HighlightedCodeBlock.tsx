@@ -2,10 +2,10 @@
 
 import { Fragment, useRef } from 'react';
 import { CodeBlockFrame } from './internal/CodeBlockFrame.js';
+import { LineTokens, NumberedLines } from './internal/codeLines.js';
 import { useCodeContrast } from './internal/useCodeContrast.js';
 import { useCodeHighlighting } from './internal/useCodeHighlighting.js';
 import type { CodeToken } from './internal/codeHighlighting.js';
-import { tokenStyle } from './internal/codeTokenStyle.js';
 import type { CodeBlockProps } from './CodeBlock.js';
 
 export interface HighlightedCodeBlockProps extends CodeBlockProps {
@@ -21,11 +21,7 @@ function Tokens({ source, tokens }: { source: string; tokens: CodeToken[][] }) {
   const lineEndings = source.match(/\r\n|\r|\n/g) ?? [];
   return tokens.map((line, index) => (
     <Fragment key={index}>
-      {line.map((token, tokenIndex) => (
-        <span key={tokenIndex} style={tokenStyle(token)} className="env-code-block-token">
-          {token.content}
-        </span>
-      ))}
+      <LineTokens line={line} />
       {lineEndings[index] ?? ''}
     </Fragment>
   ));
@@ -43,6 +39,7 @@ export function HighlightedCodeBlock({
   headerEnd,
   copyable = false,
   wrap = false,
+  lineNumbers = false,
   ...props
 }: HighlightedCodeBlockProps) {
   const preRef = useRef<HTMLPreElement>(null);
@@ -57,9 +54,16 @@ export function HighlightedCodeBlock({
       headerEnd={headerEnd}
       copyable={copyable}
       wrap={wrap}
+      lineNumbers={lineNumbers}
       preRef={preRef}
     >
-      {tokens ? <Tokens source={source} tokens={tokens} /> : source}
+      {lineNumbers ? (
+        <NumberedLines source={source} tokens={tokens} />
+      ) : tokens ? (
+        <Tokens source={source} tokens={tokens} />
+      ) : (
+        source
+      )}
     </CodeBlockFrame>
   );
 }

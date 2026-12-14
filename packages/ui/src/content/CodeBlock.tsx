@@ -1,5 +1,6 @@
 import type { ComponentPropsWithRef, ReactNode } from 'react';
 import { CodeBlockFrame } from './internal/CodeBlockFrame.js';
+import { NumberedLines } from './internal/codeLines.js';
 
 export interface CodeBlockProps extends Omit<ComponentPropsWithRef<'div'>, 'children'> {
   /** The source, as one string; it is shown and copied as it is. */
@@ -19,6 +20,12 @@ export interface CodeBlockProps extends Omit<ComponentPropsWithRef<'div'>, 'chil
   copyable?: boolean;
   /** Wraps long lines instead of scrolling them; false by default. */
   wrap?: boolean;
+  /**
+   * Numbers the lines from 1 in a gutter at their start, as an editor does, such as for a file shown
+   * in full. The numbers are not part of the text: selecting and copying gives the source alone. A
+   * line ending that closes the source starts no numbered line; false by default.
+   */
+  lineNumbers?: boolean;
 }
 
 /**
@@ -33,6 +40,7 @@ export function CodeBlock({
   headerEnd,
   copyable = false,
   wrap = false,
+  lineNumbers = false,
   ...props
 }: CodeBlockProps) {
   return (
@@ -44,8 +52,9 @@ export function CodeBlock({
       headerEnd={headerEnd}
       copyable={copyable}
       wrap={wrap}
+      lineNumbers={lineNumbers}
     >
-      {source}
+      {lineNumbers ? <NumberedLines source={source} /> : source}
     </CodeBlockFrame>
   );
 }
