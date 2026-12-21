@@ -514,7 +514,7 @@ const registry: readonly ContrastPair[] = merged([
   ...text('--env-color-fg-muted', [field], 'Icons in the field'),
   ...text(
     '--env-color-fg-placeholder',
-    [field],
+    [field, page, surface, muted, raised, popup],
     'The placeholder of an empty outlined field, select or date picker, quieter than the value',
   ),
   ...text(

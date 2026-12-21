@@ -47,7 +47,7 @@
     white-space: nowrap;
   }
   .env-date-picker-placeholder {
-    color: var(--env-color-fg-placeholder);
+    color: var(--_text-field-hint, var(--env-color-fg-placeholder));
   }
   .env-date-picker-end {
     pointer-events: none;

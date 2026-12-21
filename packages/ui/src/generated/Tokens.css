@@ -192,7 +192,7 @@
   --env-color-fg-on-selected: var(--env-color-fg-default);
   --env-color-fg-on-selected-accent: #0053b5;
   --env-color-fg-on-strong: #ffffff;
-  --env-color-fg-placeholder: #616164;
+  --env-color-fg-placeholder: #57575a;
   --env-color-fg-primary: #004aa2;
   --env-color-fg-success: #005a25;
   --env-color-fg-success-on-strong: #7ad197;
@@ -441,7 +441,7 @@
   --env-color-border-info-strong: var(--env-elevation-2-border);
   --env-color-border-muted: #5d6166;
   --env-color-border-muted-hover: #7d8185;
-  --env-color-border-muted-pressed: #a1a4a9;
+  --env-color-border-muted-pressed: #95989c;
   --env-color-border-neutral: rgb(189 191 195 / 0.55);
   --env-color-border-neutral-strong: var(--env-elevation-2-border);
   --env-color-border-primary: rgb(159 193 248 / 0.55);
