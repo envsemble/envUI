@@ -491,6 +491,9 @@
             "$value": "{palette.gray.92}"
           }
         },
+        "placeholder": {
+          "$value": "{palette.gray.84}"
+        },
         "disabled": {
           "$value": "{palette.gray.65}"
         },

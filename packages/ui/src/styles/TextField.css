@@ -140,10 +140,11 @@
     caret-color: var(--_text-field-accent, var(--env-color-border-primary-emphasis));
   }
   .env-text-field-input::placeholder {
-    color: var(--_text-field-hint, var(--env-color-fg-muted));
+    color: var(--_text-field-hint, var(--env-color-fg-placeholder));
     opacity: 1;
   }
   .env-text-field-control[data-variant='ghost'] {
+    --_text-field-hint: var(--env-color-fg-muted);
     /* contrast: text-field-ghost-hover */
     --_text-field-ghost-hover: color-mix(
       in srgb,
@@ -207,6 +208,7 @@
       var(--_text-field-well, transparent);
   }
   .env-text-field-control:has(> .env-text-field-input:is([readonly], [aria-readonly='true'])) {
+    --_text-field-hint: var(--env-color-fg-muted);
     --_text-field-interaction-hover: var(--_text-field-border-base);
     --_text-field-interaction-pressed: var(--_text-field-border-base);
   }

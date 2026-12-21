@@ -404,6 +404,9 @@
           "$value": "{contrast-high.color.fg.muted.pressed}"
         }
       },
+      "placeholder": {
+        "$value": "{contrast-high.color.fg.placeholder}"
+      },
       "disabled": {
         "$value": "{contrast-high.color.fg.disabled}"
       },

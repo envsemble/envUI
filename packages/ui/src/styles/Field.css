@@ -72,8 +72,11 @@
     --env-control-height: var(--env-control-height-lg);
   }
   .env-field-control::placeholder {
-    color: var(--env-color-fg-muted);
+    color: var(--env-color-fg-placeholder);
     opacity: 1;
+  }
+  .env-field-control:is([readonly], [aria-readonly='true'])::placeholder {
+    color: var(--env-color-fg-muted);
   }
   @media (hover: hover) {
     .env-field-control:hover:not(:disabled, [data-disabled], [readonly]) {
