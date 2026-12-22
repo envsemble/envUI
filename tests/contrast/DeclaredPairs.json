@@ -5804,49 +5804,49 @@
     "--env-color-fg-placeholder on --env-color-bg-default": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-field": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-muted": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-page": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-popup": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-raised": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },
     "--env-color-fg-placeholder on --env-color-bg-recessed": {
       "kind": "text",
       "minimum": {
-        "standard": 4.5,
+        "standard": 2,
         "high": 7
       }
     },

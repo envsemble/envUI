@@ -874,8 +874,8 @@
         }
       },
       "placeholder": {
-        "$description": "The placeholder of an empty field, select or date picker: a step quieter than muted text, so an empty field never reads as one filled in, yet readable as text.",
-        "$value": "{palette.gray.65}"
+        "$description": "The placeholder of an empty field, select or date picker: an example, never the value or a label, so it sits well below muted text, at 2:1 or more on every ground a field sits on, and an empty field never reads as one filled in.",
+        "$value": "{palette.gray.35}"
       },
       "disabled": {
         "$description": "The label, value and icon of a control that is disabled: quieter than muted text yet still readable, so a disabled control reads as unavailable rather than missing; its fill or outline quiets more. Disabled controls are exempt from the contrast minimums.",

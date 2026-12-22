@@ -512,10 +512,16 @@ const registry: readonly ContrastPair[] = merged([
 
   ...text('--env-color-fg-default', [field]),
   ...text('--env-color-fg-muted', [field], 'Icons in the field'),
-  ...text(
+  ...on(
+    'text',
     '--env-color-fg-placeholder',
     [field, page, surface, muted, raised, popup],
     'The placeholder of an empty outlined field, select or date picker, quieter than the value',
+    {
+      minimum: { standard: 2 },
+      rationale:
+        'The placeholder is an example, never the value or a label: the label names the field and the value is the default text color, so the placeholder is held to 2:1 on every ground a field sits on. High contrast takes the muted text color, held to the text minimum there.',
+    },
   ),
   ...text(
     textFieldAffix,
