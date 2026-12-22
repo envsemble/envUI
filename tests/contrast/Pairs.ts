@@ -369,7 +369,7 @@ const registry: readonly ContrastPair[] = merged([
   ...text(
     '--env-color-fg-muted',
     [page, surface, muted, raised].map((ground) => [fill, ground]),
-    'The placeholder and icons of a ghost field at rest',
+    'The placeholder and icons of a ghost field at rest, which keeps the muted placeholder on its fill',
   ),
   ...text(
     textFieldAffix,
@@ -387,7 +387,10 @@ const registry: readonly ContrastPair[] = merged([
         '--env-color-fg-default',
         'The value of an outlined or ghost read-only field on its faint fill',
       ],
-      ['--env-color-fg-muted', 'The placeholder and icons of an outlined or ghost read-only field'],
+      [
+        '--env-color-fg-muted',
+        'The placeholder and icons of an outlined or ghost read-only field, which keeps the muted placeholder on its fill',
+      ],
       [textFieldAffix, 'A prefix or a suffix in an outlined or ghost read-only field'],
     ] as const
   ).flatMap(([fg, note]) =>
@@ -508,7 +511,18 @@ const registry: readonly ContrastPair[] = merged([
   ),
 
   ...text('--env-color-fg-default', [field]),
-  ...text('--env-color-fg-muted', [field], 'Placeholders and icons in the field'),
+  ...text('--env-color-fg-muted', [field], 'Icons in the field'),
+  ...on(
+    'text',
+    '--env-color-fg-placeholder',
+    [field, page, surface, muted, raised, popup],
+    'The placeholder of an empty outlined field, select or date picker, quieter than the value',
+    {
+      minimum: { standard: 2 },
+      rationale:
+        'The placeholder is an example, never the value or a label: the label names the field and the value is the default text color, so the placeholder is held to 2:1 on every ground a field sits on. High contrast takes the muted text color, held to the text minimum there.',
+    },
+  ),
   ...text(
     textFieldAffix,
     [field, page, surface, muted, raised],

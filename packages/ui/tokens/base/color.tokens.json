@@ -861,7 +861,7 @@
       },
       "muted": {
         "$root": {
-          "$description": "Supporting text, icons, field labels, descriptions and placeholders, row details, unchecked checkbox rings: every former synonym (muted, quiet, icon, field label, hint, placeholder, row detail).",
+          "$description": "Supporting text, icons, field labels, descriptions, row details, unchecked checkbox rings: every former synonym (muted, quiet, icon, field label, hint, row detail).",
           "$value": "{palette.gray.70}"
         },
         "hover": {
@@ -872,6 +872,10 @@
           "$description": "Muted text while pressed.",
           "$value": "{palette.gray.80}"
         }
+      },
+      "placeholder": {
+        "$description": "The placeholder of an empty field, select or date picker: an example, never the value or a label, so it sits well below muted text, at 2:1 or more on every ground a field sits on, and an empty field never reads as one filled in.",
+        "$value": "{palette.gray.35}"
       },
       "disabled": {
         "$description": "The label, value and icon of a control that is disabled: quieter than muted text yet still readable, so a disabled control reads as unavailable rather than missing; its fill or outline quiets more. Disabled controls are exempt from the contrast minimums.",

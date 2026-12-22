@@ -99,7 +99,7 @@
     cursor: default;
   }
   .env-composer-input::placeholder {
-    color: var(--env-color-fg-muted);
+    color: var(--env-color-fg-placeholder);
     opacity: 1;
   }
   .env-composer-start {

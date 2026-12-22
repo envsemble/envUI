@@ -656,6 +656,9 @@
           "$value": "{palette.neutral.10}"
         }
       },
+      "placeholder": {
+        "$value": "{palette.neutral.55}"
+      },
       "disabled": {
         "$value": "{palette.neutral.40}"
       },
