@@ -118,7 +118,7 @@
     max-inline-size: 100%;
   }
   .env-select-placeholder {
-    color: var(--env-color-fg-muted);
+    color: var(--_text-field-hint, var(--env-color-fg-placeholder));
   }
   .env-select > .env-select-label {
     cursor: pointer;
